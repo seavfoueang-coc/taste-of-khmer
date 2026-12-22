@@ -1,0 +1,77 @@
+/* Page: kitchen.html ONLY | Assigned: SAMBATH - My Kitchen ingredient picker & % match cards */
+
+/* Page: kitchen.html | Assigned: SAMBATH - My Kitchen ingredient picker & % match cards */
+.kitchen-layout {
+  display: grid;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.kitchen-layout > * {
+  min-width: 0;
+}
+
+/* Page: kitchen.html | Assigned: SAMBATH - Desktop ingredients picker + recipe matches split (>= 960px) */
+@media (min-width: 60rem) {
+  .kitchen-layout {
+    grid-template-columns: 23rem 1fr;
+    align-items: start;
+  }
+}
+
+.ingredient-picker-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  max-height: 26rem;
+  overflow-y: auto;
+  padding-top: 0.5rem;
+}
+
+.match-card {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: var(--ds-color-surface);
+  border: var(--ds-border-default);
+  border-radius: var(--ds-radius-lg);
+  align-items: center;
+}
+
+.match-card > * {
+  min-width: 0;
+}
+
+.match-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.match-card-head h3 {
+  font-size: 1.1rem;
+}
+
+.match-thumb {
+  width: 6.5rem;
+  height: 5rem;
+  border-radius: var(--ds-radius-md);
+  object-fit: cover;
+  background-color: var(--ds-color-bg-subtle);
+}
+
+.match-bar {
+  height: 0.45rem;
+  border-radius: var(--ds-radius-pill);
+  background-color: var(--ds-color-bg-subtle);
+  overflow: hidden;
+  margin-block: 0.45rem;
+}
+
+.match-bar-fill {
+  height: 100%;
+  background-color: var(--ds-color-success);
+}

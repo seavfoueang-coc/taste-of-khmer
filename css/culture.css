@@ -1,0 +1,90 @@
+/* Pages: culture.html & index.html preview | Assigned: SAMBATH - Culture, Festival grids & 2-col phone layout */
+
+/* Pages: culture.html, index.html | Assigned: SAMBATH - Culture & Festival grids */
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 60rem) {
+  .culture-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.culture-section-gap {
+  margin-bottom: 3rem;
+}
+
+.culture-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: 1.5rem;
+  background-color: var(--ds-color-surface);
+  border: var(--ds-border-default);
+  border-radius: var(--ds-radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.culture-card h3 {
+  font-size: 1.25rem;
+}
+
+.culture-card p {
+  font-size: var(--ds-font-size-sm);
+  color: var(--ds-color-text-subtle);
+}
+
+.culture-summary-toggle {
+  cursor: pointer;
+  font-size: var(--ds-font-size-sm);
+  font-weight: var(--ds-font-weight-semibold);
+  color: var(--ds-color-primary);
+}
+
+.culture-body {
+  white-space: pre-line;
+  font-size: var(--ds-font-size-sm);
+  line-height: 1.75;
+  color: var(--ds-color-text);
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: var(--ds-border-default);
+}
+
+/* Pages: culture.html, index.html | Assigned: SAMBATH - Phone 2-column culture card grid (<= 640px) */
+@media (max-width: 40rem) {
+  .culture-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  .culture-card {
+    min-width: 0;
+    padding: 0.85rem;
+    gap: 0.45rem;
+    overflow-wrap: anywhere;
+  }
+
+  .culture-card h3 {
+    font-size: 0.98rem;
+    line-height: 1.32;
+  }
+
+  .culture-card p {
+    font-size: 0.78rem;
+    line-height: 1.45;
+  }
+
+  .culture-card .pill {
+    max-width: 100%;
+  }
+
+  .culture-summary-toggle,
+  .culture-body {
+    font-size: 0.76rem;
+  }
+}

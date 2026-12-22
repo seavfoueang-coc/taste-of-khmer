@@ -1,0 +1,140 @@
+/* Page: explore.html ONLY | Assigned: FOU - Explore directory, filters & toolbar */
+
+/* Page: explore.html | Assigned: FOU - Explore Food directory, filter sidebar & results toolbar */
+.explore-header {
+  padding-block: 2rem 1.5rem;
+}
+
+.explore-header h1 {
+  font-size: var(--ds-font-size-4xl);
+}
+
+.explore-body {
+  padding-bottom: 4rem;
+}
+
+.chip-bar {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 1rem 0;
+  border-bottom: var(--ds-border-default);
+  scrollbar-width: none;
+}
+
+.chip-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.explore-layout {
+  display: grid;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.explore-layout > * {
+  min-width: 0;
+}
+
+/* Page: explore.html | Assigned: FOU - Desktop sidebar + dish grid split (>= 1024px) */
+@media (min-width: 64rem) {
+  .explore-layout {
+    grid-template-columns: 15.5rem 1fr;
+    align-items: start;
+  }
+}
+
+.filter-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  background-color: var(--ds-color-surface);
+  border: var(--ds-border-default);
+  border-radius: var(--ds-radius-lg);
+}
+
+.filter-sidebar-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-sidebar h2 {
+  font-size: 1.15rem;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: var(--ds-font-size-sm);
+  font-weight: var(--ds-font-weight-semibold);
+  color: var(--ds-color-primary);
+}
+
+.select-input {
+  width: 100%;
+  min-height: 2.65rem;
+  padding: 0.4rem 0.75rem;
+  border: var(--ds-border-strong);
+  border-radius: var(--ds-radius-md);
+  background-color: var(--ds-color-surface);
+}
+
+.select-inline {
+  width: auto;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: var(--ds-font-size-sm);
+  font-weight: var(--ds-font-weight-regular);
+  color: var(--ds-color-text);
+  cursor: pointer;
+}
+
+.checkbox-row input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--ds-color-primary);
+}
+
+.results-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: var(--ds-border-default);
+}
+
+.results-count {
+  font-size: var(--ds-font-size-xl);
+}
+
+.toolbar-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.load-more-wrap {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.sentinel {
+  width: 100%;
+  height: 1px;
+}

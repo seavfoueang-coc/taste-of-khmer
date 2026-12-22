@@ -1,0 +1,203 @@
+/* Page: index.html ONLY | Assigned: FOU (Hero, Autocomplete) & SHARE/SAMBATH (Category Grid) */
+
+/* Page: index.html | Assigned: FOU - Home hero banner, stats & autocomplete search */
+.hero {
+  padding-block: clamp(2rem, 4.5vw, 4rem);
+}
+
+.hero-grid {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-grid > * {
+  min-width: 0;
+}
+
+/* Page: index.html | Assigned: FOU - Desktop 2-column hero split (>= 960px) */
+@media (min-width: 60rem) {
+  .hero-grid {
+    grid-template-columns: 1fr 1.15fr;
+    gap: 3rem;
+  }
+}
+
+.hero-title {
+  font-size: var(--ds-font-size-4xl);
+  line-height: 1.12;
+  max-width: 16ch;
+}
+
+html[lang='km'] .hero-title {
+  font-family: var(--ds-font-body-km);
+  font-weight: var(--ds-font-weight-bold);
+  font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem);
+  line-height: 1.38;
+  max-width: none;
+}
+
+.hero-lead {
+  margin-top: 1rem;
+  max-width: 48ch;
+  font-size: var(--ds-font-size-lg);
+  color: var(--ds-color-text-subtle);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: var(--ds-border-default);
+}
+
+.stat-value {
+  display: block;
+  font-family: var(--ds-font-heading);
+  font-size: 1.5rem;
+  font-weight: var(--ds-font-weight-semibold);
+  color: var(--ds-color-primary);
+}
+
+.stat-label {
+  font-size: var(--ds-font-size-xs);
+  color: var(--ds-color-text-subtle);
+}
+
+.hero-figure {
+  margin: 0;
+  border-radius: var(--ds-radius-lg);
+  overflow: hidden;
+  background-color: var(--ds-color-bg-subtle);
+  box-shadow: var(--ds-shadow-md);
+  aspect-ratio: 16 / 10;
+}
+
+.hero-figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Page: index.html | Assigned: FOU - Search autocomplete dropdown */
+.autocomplete-list {
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  right: 0;
+  z-index: var(--ds-z-dropdown);
+  margin: 0;
+  padding: 0.35rem;
+  list-style: none;
+  background-color: var(--ds-color-surface);
+  border: var(--ds-border-strong);
+  border-radius: var(--ds-radius-md);
+  box-shadow: var(--ds-shadow-md);
+  max-height: 20rem;
+  overflow-y: auto;
+}
+
+.autocomplete-list.hidden {
+  display: none;
+}
+
+.autocomplete-item a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--ds-radius-sm);
+  color: var(--ds-color-text);
+}
+
+.autocomplete-item a:hover {
+  background-color: var(--ds-color-bg-subtle);
+  color: var(--ds-color-primary);
+}
+
+.autocomplete-sub {
+  font-size: var(--ds-font-size-xs);
+  color: var(--ds-color-text-subtle);
+}
+
+/* Page: index.html ONLY | Assigned: SHARE - Featured Category Cards */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+@media (max-width: 64rem) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.category-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 13rem;
+  border-radius: var(--ds-radius-lg);
+  overflow: hidden;
+  background-color: var(--ds-primitive-forest-900);
+  color: var(--ds-color-text-inverse);
+  box-shadow: var(--ds-shadow-sm);
+}
+
+.category-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 260ms var(--ds-ease-standard);
+}
+
+.category-card:hover img {
+  transform: scale(1.04);
+}
+
+.category-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgb(19 35 28 / 84%) 10%, rgb(19 35 28 / 15%) 65%);
+}
+
+.category-card-body {
+  position: relative;
+  z-index: 1;
+  padding: 1.25rem;
+}
+
+.category-card-title {
+  color: var(--ds-color-text-inverse);
+  font-size: 1.25rem;
+}
+
+.category-card-count {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: var(--ds-font-size-xs);
+  color: var(--ds-primitive-gold-200);
+}
+
+/* Page: index.html | Assigned: SAMBATH - Phone 2-column category layout (<= 640px) */
+@media (max-width: 40rem) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+}

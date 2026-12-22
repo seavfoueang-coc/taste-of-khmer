@@ -1,0 +1,1033 @@
+/* Taste of Khmer — Modular CSS Architecture (FOU | SATYA | SAMBATH | SHARE)
+ *
+ * CSS PAGE & AUTHOR MAP (which CSS is for which page, and who did it):
+ *   1. css/fonts.css       -> Offline @font-face (Lora, Inter, Kantumruy Pro) .... All 6 pages .................... FOU
+ *   2. css/tokens.css      -> Colors, fluid type, spacing & :lang(km) rules ..... All 6 pages .................... FOU
+ *   3. css/common.css      -> Base, nav header, saved modal, dish cards & footer .. All 6 pages .................... SHARE / SAMBATH
+ *   4. css/home.css        -> Hero banner, stats, autocomplete & category grid .... index.html ONLY ................ FOU / SHARE
+ *   5. css/explore.css     -> Explore header, filter sidebar & results toolbar .... explore.html ONLY .............. FOU
+ *   6. css/dish-recipe.css -> Dish details, protein picker, portions & timers ..... dish.html & recipe.html ONLY ... SATYA
+ *   7. css/kitchen.css     -> My Kitchen ingredient picker & % match cards ........ kitchen.html ONLY .............. SAMBATH
+ *   8. css/culture.css     -> Culture & festival grids + 2-col phone cards ........ culture.html & index.html ...... SAMBATH
+ *   9. css/slides.css      -> Presentation slide deck ............................. slides.html ONLY ............... SHARE
+ */
+
+/* Pages: All 6 website pages | Assigned: SHARE - Base styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--ds-color-bg);
+  color: var(--ds-color-text);
+  font-family: var(--ds-font-body);
+  font-size: var(--ds-font-size-md);
+  line-height: var(--ds-line-height-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+html[lang='km'] body {
+  font-family: var(--ds-font-body-km);
+  line-height: var(--ds-line-height-roomy);
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--ds-color-link);
+  text-decoration: none;
+  transition: color var(--ds-duration-fast) var(--ds-ease-standard);
+}
+
+a:hover {
+  color: var(--ds-color-link-hover);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ds-color-focus);
+  outline-offset: 2px;
+  box-shadow: var(--ds-focus-ring);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--ds-font-heading);
+  font-weight: var(--ds-font-weight-medium);
+  line-height: var(--ds-line-height-heading);
+  letter-spacing: var(--ds-letter-spacing-tight);
+  color: var(--ds-color-primary);
+}
+
+html[lang='km'] h1,
+html[lang='km'] h2,
+html[lang='km'] h3,
+html[lang='km'] h4 {
+  font-family: var(--ds-font-body-km);
+  font-weight: var(--ds-font-weight-semibold);
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+p {
+  margin: 0;
+}
+
+/* Pages: All 6 website pages | Assigned: SHARE - Layout Containers & Sections */
+.container {
+  width: 100%;
+  max-width: 100%;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 2.5vw, 2.5rem);
+}
+
+.container-reading {
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 2.5vw, 2.5rem);
+}
+
+.section {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.section-compact {
+  padding-block: 1.25rem;
+}
+
+.section-subtle {
+  background-color: var(--ds-color-bg-subtle);
+  border-block: var(--ds-border-default);
+}
+
+.section-dark {
+  background-color: var(--ds-color-surface-inverse);
+  color: var(--ds-color-text-inverse);
+}
+
+.section-dark h2,
+.section-dark h3 {
+  color: var(--ds-color-text-inverse);
+}
+
+/* Pages: All 6 website pages | Assigned: SHARE - Screen readers, eyebrows & spacing utilities */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Assigned: SHARE - Show/hide utility class from DOM Cheat Sheet */
+.hidden {
+  display: none;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+  font-size: var(--ds-font-size-xs);
+  font-weight: var(--ds-font-weight-semibold);
+  letter-spacing: var(--ds-letter-spacing-caps);
+  text-transform: uppercase;
+  color: var(--ds-color-accent-strong);
+}
+
+html[lang='km'] .eyebrow {
+  font-size: var(--ds-font-size-sm);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.eyebrow::before {
+  content: '';
+  width: 1.5rem;
+  height: 2px;
+  background-color: var(--ds-color-secondary);
+}
+
+.section-dark .eyebrow {
+  color: var(--ds-color-secondary);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.section-title {
+  font-size: var(--ds-font-size-3xl);
+}
+
+.section-subtitle {
+  font-size: var(--ds-font-size-2xl);
+  margin-bottom: 1.25rem;
+}
+
+.section-lead {
+  margin-top: 0.6rem;
+  max-width: var(--ds-measure-copy);
+  color: var(--ds-color-text-subtle);
+}
+
+.section-dark .section-lead {
+  color: var(--ds-primitive-gold-200);
+}
+
+.muted-text {
+  font-size: var(--ds-font-size-sm);
+  color: var(--ds-color-text-subtle);
+}
+
+.stack-sm {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.stack-md {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.space-top {
+  margin-top: 2rem;
+}
+
+/* Pages: All 6 website pages | Assigned: SHARE - Buttons & Links */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--ds-radius-md);
+  border: 1px solid transparent;
+  font-weight: var(--ds-font-weight-semibold);
+  font-size: var(--ds-font-size-sm);
+  transition: background-color var(--ds-duration-fast) var(--ds-ease-standard),
+    border-color var(--ds-duration-fast) var(--ds-ease-standard),
+    color var(--ds-duration-fast) var(--ds-ease-standard);
+}
+
+.btn-sm {
+  min-height: 2rem;
+  padding: 0.25rem 0.75rem;
+}
+
+.btn-primary {
+  background-color: var(--ds-color-primary);
+  color: var(--ds-color-on-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--ds-color-primary-hover);
+  color: var(--ds-color-on-primary);
+}
+
+.btn-secondary {
+  background-color: var(--ds-color-surface);
+  border-color: var(--ds-color-border-strong);
+  color: var(--ds-color-primary);
+}
+
+.btn-secondary:hover {
+  border-color: var(--ds-color-primary);
+  background-color: var(--ds-color-bg-subtle);
+}
+
+.btn-outline-light {
+  background-color: transparent;
+  border-color: var(--ds-color-secondary);
+  color: var(--ds-color-text-inverse);
+}
+
+.btn-outline-light:hover {
+  background-color: var(--ds-color-secondary);
+  color: var(--ds-primitive-forest-950);
+}
+
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: var(--ds-font-weight-semibold);
+  font-size: var(--ds-font-size-sm);
+  color: var(--ds-color-primary);
+}
+
+.link-arrow:hover {
+  color: var(--ds-color-accent-strong);
+}
+
+/* Pages: All 6 website pages | Assigned: SAMBATH - Navigation & Mobile header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--ds-z-sticky);
+  background-color: var(--ds-color-header-bg);
+  backdrop-filter: blur(10px);
+  border-bottom: var(--ds-border-default);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 4.25rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--ds-color-primary);
+  font-weight: var(--ds-font-weight-semibold);
+  white-space: nowrap;
+}
+
+.brand-logo {
+  width: 2.35rem;
+  height: 2.35rem;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-title {
+  font-family: var(--ds-font-heading);
+  font-size: 1.125rem;
+}
+
+.brand-sub {
+  font-family: var(--ds-font-body-km);
+  font-size: 0.75rem;
+  color: var(--ds-color-accent-strong);
+}
+
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--ds-radius-md);
+  font-size: var(--ds-font-size-sm);
+  font-weight: var(--ds-font-weight-medium);
+  color: var(--ds-color-text);
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current='page'] {
+  background-color: var(--ds-color-bg-subtle);
+  color: var(--ds-color-primary);
+  font-weight: var(--ds-font-weight-semibold);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.lang-switch {
+  display: inline-flex;
+  flex-shrink: 0;
+  border: var(--ds-border-strong);
+  border-radius: var(--ds-radius-pill);
+  overflow: hidden;
+  background-color: var(--ds-color-surface);
+}
+
+.lang-switch button {
+  border: 0;
+  background: transparent;
+  padding: 0.35rem 0.75rem;
+  min-height: 2.25rem;
+  font-size: var(--ds-font-size-xs);
+  font-weight: var(--ds-font-weight-semibold);
+  color: var(--ds-color-text-subtle);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.lang-switch button.is-active {
+  background-color: var(--ds-color-primary);
+  color: var(--ds-color-on-primary);
+}
+
+.saved-badge-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 2.25rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--ds-radius-pill);
+  border: var(--ds-border-strong);
+  background-color: var(--ds-color-surface);
+  font-size: var(--ds-font-size-xs);
+  font-weight: var(--ds-font-weight-semibold);
+  color: var(--ds-color-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.saved-badge-btn:hover {
+  border-color: var(--ds-color-primary);
+}
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: var(--ds-border-strong);
+  border-radius: var(--ds-radius-md);
+  background-color: var(--ds-color-surface);
+  color: var(--ds-color-primary);
+}
+
+/* Pages: All 6 website pages | Assigned: SAMBATH - Mobile compact header (<= 640px) */
+@media (max-width: 40rem) {
+  .header-inner {
+    gap: 0.5rem;
+    min-height: 3.75rem;
+  }
+
+  .brand {
+    gap: 0.45rem;
+    min-width: 0;
+  }
+
+  .brand-logo {
+    width: 2rem;
+    height: 2rem;
+    flex-shrink: 0;
+  }
+
+  .brand-title {
+    font-size: 0.95rem;
+  }
+
+  .brand-sub {
+    font-size: 0.68rem;
+  }
+
+  .header-actions {
+    gap: 0.35rem;
+  }
+
+  .saved-badge-btn {
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    font-size: 0.95rem;
+  }
+
+  .saved-badge-btn #saved-count-label {
+    display: none;
+  }
+
+  .lang-switch button {
+    padding: 0.3rem 0.55rem;
+    min-height: 2.1rem;
+  }
+
+  .menu-toggle {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}
+
+.mobile-nav {
+  display: none;
+  border-top: var(--ds-border-default);
+  background-color: var(--ds-color-bg);
+  padding: 0.75rem clamp(1rem, 2.5vw, 2.5rem) 1rem;
+}
+
+.mobile-nav.open {
+  display: block;
+}
+
+.mobile-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.mobile-nav a {
+  display: block;
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--ds-radius-md);
+  font-weight: var(--ds-font-weight-medium);
+  color: var(--ds-color-text);
+}
+
+.mobile-nav a[aria-current='page'] {
+  background-color: var(--ds-color-bg-subtle);
+  color: var(--ds-color-primary);
+  font-weight: var(--ds-font-weight-semibold);
+}
+
+/* Pages: All 6 website pages | Assigned: SAMBATH - Desktop inline navigation (>= 960px) */
+@media (min-width: 60rem) {
+  .nav-links {
+    display: flex;
+  }
+  .menu-toggle,
+  .mobile-nav.open {
+    display: none;
+  }
+}
+
+/* Pages: index.html, explore.html, kitchen.html | Assigned: FOU - Shared search inputs */
+.search-box {
+  position: relative;
+  max-width: 46rem;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.5rem 1rem;
+  border: var(--ds-border-strong);
+  border-radius: var(--ds-radius-md);
+  background-color: var(--ds-color-surface);
+  font-size: var(--ds-font-size-md);
+}
+
+.search-input-sm {
+  min-height: 2.5rem;
+  font-size: var(--ds-font-size-sm);
+}
+
+.search-input:focus {
+  border-color: var(--ds-color-primary);
+}
+
+/* Pages: All 6 website pages | Assigned: SHARE - Dish cards & grid */
+.dish-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.75rem 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dish-grid > li {
+  min-width: 0;
+}
+
+.dish-grid-compact {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 64rem) {
+  .dish-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.dish-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--ds-color-surface);
+  border: var(--ds-border-default);
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform var(--ds-duration-fast) var(--ds-ease-standard),
+    box-shadow var(--ds-duration-fast) var(--ds-ease-standard);
+}
+
+.dish-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--ds-shadow-md);
+}
+
+.dish-media-wrap {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background-color: var(--ds-color-bg-subtle);
+  overflow: hidden;
+}
+
+.dish-media-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 260ms var(--ds-ease-standard);
+}
+
+.dish-card:hover .dish-media-wrap img {
+  transform: scale(1.03);
+}
+
+.dish-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 1rem;
+  text-align: center;
+  color: var(--ds-color-text-subtle);
+  background: linear-gradient(135deg, var(--ds-color-bg-subtle), var(--ds-primitive-gold-200));
+  font-size: var(--ds-font-size-xs);
+}
+
+.save-btn {
+  position: absolute;
+  top: 0.65rem;
+  left: 0.65rem;
+  z-index: 2;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--ds-radius-circle);
+  border: 1px solid rgb(255 255 255 / 60%);
+  background-color: rgb(255 255 255 / 92%);
+  color: var(--ds-color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.dish-time-badge {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  z-index: 2;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--ds-radius-pill);
+  background-color: rgb(143 71 45 / 92%);
+  color: var(--ds-color-on-primary);
+  font-size: 0.75rem;
+  font-weight: var(--ds-font-weight-semibold);
+  line-height: 1.25;
+  pointer-events: none;
+}
+
+.save-btn.is-active {
+  background-color: var(--ds-color-accent);
+  border-color: var(--ds-color-accent);
+  color: var(--ds-color-on-primary);
+}
+
+.dish-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  padding: 1rem;
+  gap: 0.45rem;
+}
+
+.dish-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--ds-radius-pill);
+  font-size: 0.72rem;
+  font-weight: var(--ds-font-weight-semibold);
+  background-color: var(--ds-color-bg-subtle);
+  color: var(--ds-color-primary);
+}
+
+.pill-recipe {
+  background-color: var(--ds-color-success-bg);
+  color: var(--ds-color-success);
+}
+
+.pill-accent {
+  background-color: var(--ds-primitive-gold-200);
+  color: var(--ds-color-accent-strong);
+}
+
+.dish-title {
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.dish-title a {
+  color: var(--ds-color-primary);
+}
+
+.dish-title a:hover {
+  color: var(--ds-color-accent-strong);
+}
+
+.dish-subname {
+  font-size: var(--ds-font-size-xs);
+  color: var(--ds-color-text-subtle);
+}
+
+/* Assigned: SHARE - Short 2-line preview height for dish card summaries */
+.dish-desc {
+  font-size: var(--ds-font-size-sm);
+  color: var(--ds-color-text-subtle);
+  line-height: 1.55;
+  max-height: 3.1em;
+  overflow: hidden;
+}
+
+/* Pages: All 6 website pages | Assigned: SAMBATH - Phone 2-column dish layout (<= 640px) */
+@media (max-width: 40rem) {
+  .dish-grid,
+  .dish-grid-compact {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  .dish-card-body {
+    padding: 0.65rem;
+    gap: 0.3rem;
+  }
+
+  .dish-title {
+    font-size: 0.92rem;
+  }
+
+  .dish-subname {
+    font-size: 0.72rem;
+  }
+
+  .dish-desc {
+    font-size: 0.76rem;
+    line-height: 1.4;
+    max-height: 2.8em;
+  }
+
+  .dish-meta-row {
+    gap: 0.25rem;
+  }
+
+  .pill {
+    font-size: 0.68rem;
+    padding: 0.15rem 0.45rem;
+  }
+
+  .save-btn {
+    top: 0.45rem;
+    left: 0.45rem;
+    width: 1.9rem;
+    height: 1.9rem;
+    font-size: 0.95rem;
+  }
+
+  .dish-time-badge {
+    top: 0.45rem;
+    right: 0.45rem;
+    font-size: 0.68rem;
+    padding: 0.18rem 0.5rem;
+  }
+}
+
+/* Pages: explore.html, dish.html, recipe.html, kitchen.html | Assigned: SHARE - Option & filter pills */
+.chip {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.35rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--ds-radius-pill);
+  border: var(--ds-border-strong);
+  background-color: var(--ds-color-surface);
+  color: var(--ds-color-text);
+  font-size: var(--ds-font-size-sm);
+  font-weight: var(--ds-font-weight-medium);
+}
+
+.chip:hover {
+  border-color: var(--ds-color-primary);
+}
+
+/* Assigned: FOU - Highlights the active filter pill button */
+.chip.is-active {
+  background-color: var(--ds-color-primary);
+  border-color: var(--ds-color-primary);
+  color: var(--ds-color-on-primary);
+}
+
+.chip-count {
+  font-size: 0.72rem;
+  opacity: 0.8;
+}
+
+/* Pages: All 6 website pages | Assigned: SHARE - Empty state messages */
+.empty-state {
+  padding: 3rem 1.5rem;
+  text-align: center;
+  background-color: var(--ds-color-surface);
+  border: var(--ds-border-default);
+  border-radius: var(--ds-radius-lg);
+}
+
+.empty-state p {
+  margin-top: 0.5rem;
+  color: var(--ds-color-text-subtle);
+}
+
+.empty-actions {
+  margin-top: 1.25rem;
+}
+
+/* Pages: index.html, explore.html | Assigned: FOU - Meal-time filter bar */
+.meal-chip-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 0.75rem 0 1.05rem;
+  border-bottom: var(--ds-border-default);
+}
+
+.meal-chip-bar-home {
+  margin-top: 1.15rem;
+  padding: 0;
+  border-bottom: 0;
+}
+
+.meal-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.4rem;
+  padding: 0.4rem 1rem;
+  border-radius: var(--ds-radius-pill);
+  border: var(--ds-border-strong);
+  background-color: var(--ds-color-surface);
+  color: var(--ds-color-text);
+  font-size: var(--ds-font-size-sm);
+  font-weight: var(--ds-font-weight-semibold);
+  text-decoration: none;
+  transition: background-color var(--ds-duration-fast), border-color var(--ds-duration-fast), color var(--ds-duration-fast);
+}
+
+.meal-chip:hover {
+  border-color: var(--ds-color-accent-strong);
+  color: var(--ds-color-accent-strong);
+}
+
+.meal-chip.is-active,
+.meal-chip.is-all {
+  background-color: var(--ds-color-accent-strong);
+  border-color: var(--ds-color-accent-strong);
+  color: var(--ds-color-on-primary);
+}
+
+/* Pages: All 6 website pages | Assigned: SAMBATH - Saved dishes modal overlay */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--ds-z-dialog);
+  background-color: var(--ds-color-backdrop);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-backdrop.hidden {
+  display: none;
+}
+
+.saved-dialog {
+  width: min(92vw, 44rem);
+  max-height: 82vh;
+  border: var(--ds-border-strong);
+  border-radius: var(--ds-radius-lg);
+  background-color: var(--ds-color-bg);
+  color: var(--ds-color-text);
+  box-shadow: var(--ds-shadow-overlay);
+  overflow: hidden;
+}
+
+.dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-bottom: var(--ds-border-default);
+  background-color: var(--ds-color-surface);
+}
+
+.dialog-head h2 {
+  font-size: 1.25rem;
+}
+
+.dialog-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.dialog-body {
+  padding: 1.25rem;
+  overflow-y: auto;
+  max-height: calc(82vh - 4.5rem);
+}
+
+/* Pages: All 6 website pages | Assigned: SHARE - Site Footer */
+.site-footer {
+  margin-top: auto;
+  background-color: var(--ds-primitive-forest-950);
+  color: var(--ds-primitive-gold-200);
+  padding-block: 3rem 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 48rem) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.footer-brand-lockup {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.footer-logo {
+  height: 2.6rem;
+  width: auto;
+  padding: 0.35rem 0.7rem;
+  border-radius: var(--ds-radius-md);
+  background-color: var(--ds-color-bg);
+}
+
+.footer-brand-lockup .footer-km {
+  margin: 0;
+  font-family: var(--ds-font-body-km);
+  color: var(--ds-color-secondary);
+  font-size: 1rem;
+}
+
+.site-footer h2 {
+  color: var(--ds-color-text-inverse);
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer-text {
+  font-size: var(--ds-font-size-sm);
+  opacity: 0.88;
+}
+
+.site-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.site-footer a {
+  color: var(--ds-primitive-gold-200);
+  font-size: var(--ds-font-size-sm);
+}
+
+.site-footer a:hover {
+  color: var(--ds-color-text-inverse);
+}
+
+.footer-bottom {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgb(255 255 255 / 14%);
+  font-size: var(--ds-font-size-xs);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+}

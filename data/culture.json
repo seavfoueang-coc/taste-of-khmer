@@ -1,0 +1,377 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "collection": "culture",
+  "datasetVersion": "1.0.0",
+  "generated": "2026-12-22"
+ },
+ "items": [
+  {
+   "id": "cult-history-of-cambodian-cuisine",
+   "slug": "history-of-cambodian-cuisine",
+   "title": {
+    "km": "ប្រវត្តិសង្ខេបនៃម្ហូបខ្មែរ",
+    "en": "A short history of Cambodian cuisine"
+   },
+   "summary": {
+    "km": "ភស្តុតាងបុរាណវិទ្យាបង្ហាញថា សហគមន៍តាមបណ្ដោយទន្លេមេគង្គ និងទន្លេសាប បានដាំស្រូវ និងនេសាទត្រី តាំងពីសតវត្សដំបូងនៃគ្រិស្តសករាជ។ ពាណិជ្ជករឥណ្ឌាបាននាំយកគ្រឿងទេសចូលមកប្រហែលសតវត្សទី២ ហើយផ្ទះបាយរាជវាំងបានទទួលយកគ្រឿងការីបែបឥណ្ឌាខាងត្បូង ដោយបន្ថែមស្លឹកគ្រៃ និងរំដេង។",
+    "en": "Archaeological evidence shows communities along the Mekong and Tonle Sap growing rice and gathering fish and seafood by the first centuries CE. Indian merchants introduced spices from around the 2nd century, and the royal kitchen adopted South Indian-style curry pastes, to which lemongrass and galangal were added."
+   },
+   "body": {
+    "en": "Early rice and fish cultures\n\nArchaeological evidence shows communities along the Mekong and Tonle Sap growing rice and gathering fish and seafood by the first centuries CE. Indian merchants introduced spices from around the 2nd century, and the royal kitchen adopted South Indian-style curry pastes, to which lemongrass and galangal were added.\n\nThe Khmer Empire\n\nThe Chinese envoy Zhou Daguan recorded many vegetables and fruits in late-13th-century Angkor, and archaeobotanical work at Angkor Wat and Ta Prohm has found rice, sesame, mung beans, black and long pepper and citrus rind. The Khmer Empire’s cuisine spread into neighbouring regions, and fermented fish such as prahok became part of Isan and Lao cooking.\n\nPortuguese, Vietnamese, Chinese and French influences\n\nFrom the 16th century Portuguese traders brought papaya, tomato, pineapple, peanuts, cashews and sweet potato; egg-thread desserts such as krop khnol descend from Portuguese fios de ovos. Lok lak is believed to be borrowed from Vietnamese cooking. Chinese migrants brought stir-frying (cha) and noodle dishes. The French protectorate (1863–1953) made baguettes, coffee and condensed milk part of daily life.\n\nLoss and revival\n\nThe civil war and the Khmer Rouge period disrupted the passing on of culinary knowledge; under the Khmer Rouge food was reduced to thin rice gruel. Since the 2010s, a group of Siem Reap chefs has worked on what is called New Cambodian Cuisine, and recipe apps and cookbooks now help record traditional dishes.",
+    "km": "វប្បធម៌ស្រូវ និងត្រីដំបូង\n\nភស្តុតាងបុរាណវិទ្យាបង្ហាញថា សហគមន៍តាមបណ្ដោយទន្លេមេគង្គ និងទន្លេសាប បានដាំស្រូវ និងនេសាទត្រី តាំងពីសតវត្សដំបូងនៃគ្រិស្តសករាជ។ ពាណិជ្ជករឥណ្ឌាបាននាំយកគ្រឿងទេសចូលមកប្រហែលសតវត្សទី២ ហើយផ្ទះបាយរាជវាំងបានទទួលយកគ្រឿងការីបែបឥណ្ឌាខាងត្បូង ដោយបន្ថែមស្លឹកគ្រៃ និងរំដេង។\n\nសម័យអាណាចក្រខ្មែរ\n\nអ្នកការទូតចិន ជីវ តាក្វាន់ បានកត់ត្រាបន្លែ និងផ្លែឈើជាច្រើននៅអង្គរនៅចុងសតវត្សទី១៣ ហើយការស្រាវជ្រាវរុក្ខសាស្ត្របុរាណនៅប្រាសាទអង្គរវត្ត និងតាព្រហ្ម បានរកឃើញស្រូវ ល្ង សណ្ដែកខៀវ ម្រេច និងសំបកក្រូច។ ម្ហូបនៃអាណាចក្រខ្មែរបានរីករាលដាលទៅតំបន់ជិតខាង ហើយត្រីផ្អាប់ដូចជាប្រហុកបានក្លាយជាផ្នែកមួយនៃម្ហូបឦសាន និងឡាវ។\n\nឥទ្ធិពលព័រទុយហ្គាល់ វៀតណាម ចិន និងបារាំង\n\nចាប់ពីសតវត្សទី១៦ ពាណិជ្ជករព័រទុយហ្គាល់បាននាំយកល្ហុង ប៉េងប៉ោះ ម្នាស់ សណ្ដែកដី ស្វាយចន្ទី និងដំឡូងជ្វា ហើយបង្អែមដូចជាគ្រាប់ខ្នុរ មានប្រភពពី fios de ovos។ គេជឿថាឡុកឡាក់ខ្ចីពីម្ហូបវៀតណាម។ ជនអន្តោប្រវេសន៍ចិនបាននាំយកការឆា និងម្ហូបមីផ្សេងៗ។ សម័យអាណាព្យាបាលបារាំង (១៨៦៣–១៩៥៣) ធ្វើឲ្យនំបុ័ង កាហ្វេ និងទឹកដោះគោខាប់ក្លាយជារបស់ប្រចាំថ្ងៃ។\n\nការបាត់បង់ និងការស្ដារឡើងវិញ\n\nសង្គ្រាមស៊ីវិល និងរបបខ្មែរក្រហម បានរំខានដល់ការបន្តចំណេះដឹងធ្វើម្ហូប។ ក្រោមរបបខ្មែរក្រហម អាហារត្រូវបានកាត់បន្ថយមកនៅត្រឹមបបររាវ។ តាំងពីទសវត្សរ៍២០១០ មក ចុងភៅមួយក្រុមនៅសៀមរាបបានធ្វើការលើអ្វីដែលហៅថា «ម្ហូបខ្មែរថ្មី» ហើយកម្មវិធីទូរស័ព្ទ និងសៀវភៅម្ហូបកំពុងជួយកត់ត្រាម្ហូបប្រពៃណី។"
+   },
+   "relatedDishIds": [
+    "dish-fish-amok",
+    "dish-samlor-korko",
+    "dish-beef-lok-lak",
+    "dish-prahok-ktis"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-kroeung",
+   "slug": "kroeung",
+   "title": {
+    "km": "គ្រឿង៖ គ្រឿងបុកនៃម្ហូបខ្មែរ",
+    "en": "Kroeung: the herb pastes of Khmer cooking"
+   },
+   "summary": {
+    "km": "គ្រឿង ជាក្រុមនៃគ្រឿងបុកស្រស់ក្នុងត្បាល់ធ្ងន់។ មូលដ្ឋានទូទៅគឺស្លឹកគ្រៃ សំបក និងស្លឹកក្រូចសើច រំដេង រមៀត ខ្ទឹមស និងខ្ទឹមក្រហម ហើយអាចដាក់ម្ទេសក្រហមស្ងួត ឬមើមដូចជាខ្ជាយ តាមម្ហូបនីមួយៗ។",
+    "en": "Kroeung (គ្រឿង, \"ingredients\") is a family of fresh pastes pounded in a heavy mortar. The usual base is lemongrass, kaffir lime zest and leaves, galangal, turmeric, garlic and shallot, with dried red chilli or rhizomes such as fingerroot depending on the dish."
+   },
+   "body": {
+    "en": "What kroeung is\n\nKroeung (គ្រឿង, \"ingredients\") is a family of fresh pastes pounded in a heavy mortar. The usual base is lemongrass, kaffir lime zest and leaves, galangal, turmeric, garlic and shallot, with dried red chilli or rhizomes such as fingerroot depending on the dish.\n\nColours and uses\n\nYellow kroeung (coloured by turmeric) is the everyday base for soups such as samlor machu kroeung. Green kroeung uses a high proportion of lemongrass leaf and is the base of samlor korko; pounded with prahok it becomes the dip teuk kroeung. Red kroeung uses soaked dried chillies and lemongrass stalk and is the base of curries.\n\nIndividual and royal kroeung\n\nPastes made for a single dish, such as the paste for fish amok, are called individual kroeung. Royal kroeung is more standardised and may add coriander and kaffir lime leaves.",
+    "km": "តើគ្រឿងជាអ្វី\n\nគ្រឿង ជាក្រុមនៃគ្រឿងបុកស្រស់ក្នុងត្បាល់ធ្ងន់។ មូលដ្ឋានទូទៅគឺស្លឹកគ្រៃ សំបក និងស្លឹកក្រូចសើច រំដេង រមៀត ខ្ទឹមស និងខ្ទឹមក្រហម ហើយអាចដាក់ម្ទេសក្រហមស្ងួត ឬមើមដូចជាខ្ជាយ តាមម្ហូបនីមួយៗ។\n\nពណ៌ និងការប្រើប្រាស់\n\nគ្រឿងលឿង (ពណ៌ពីរមៀត) ជាមូលដ្ឋានប្រចាំថ្ងៃសម្រាប់សម្លដូចជាសម្លម្ជូរគ្រឿង។ គ្រឿងខៀវប្រើស្លឹកគ្រៃច្រើន និងជាមូលដ្ឋានសម្លកកូរ ហើយបើបុកជាមួយប្រហុកវាក្លាយជាទឹកគ្រឿង។ គ្រឿងក្រហមប្រើម្ទេសស្ងួតត្រាំ និងដើមស្លឹកគ្រៃ ហើយជាមូលដ្ឋានការី។\n\nគ្រឿងបុគ្គល និងគ្រឿងរាជវាំង\n\nគ្រឿងដែលបុកសម្រាប់ម្ហូបតែមួយមុខ ដូចជាគ្រឿងអាម៉ុក ហៅថាគ្រឿងបុគ្គល។ គ្រឿងរាជវាំងមានស្តង់ដារជាង ហើយអាចបន្ថែមជីរវ៉ាន់ស៊ុយ និងស្លឹកក្រូចសើច។"
+   },
+   "relatedDishIds": [
+    "dish-samlor-korko",
+    "dish-fish-amok",
+    "dish-teuk-kroeung",
+    "dish-pork-long-bean-kroeung",
+    "dish-pork-rib-kroeung"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-kroeung",
+    "src-wp-cambodian-cuisine"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-prahok-and-fermented-fish",
+   "slug": "prahok-and-fermented-fish",
+   "title": {
+    "km": "ប្រហុក និងអាហារផ្អាប់របស់កម្ពុជា",
+    "en": "Prahok and the fermented foods of Cambodia"
+   },
+   "summary": {
+    "km": "ប្រហុកចាប់ផ្ដើមជាវិធីរក្សាទុកត្រីសម្រាប់ខែដែលខ្វះត្រីស្រស់។ វាប្រៃ និងមានក្លិនខ្លាំង ហើយគេប្រើដាក់ស្ទើរគ្រប់ម្ហូបខ្មែរ បរិភោគជាមួយបាយ ឬធ្វើជាទឹកជ្រលក់។",
+    "en": "Prahok began as a way to keep fish for the months when fresh fish was scarce. It is salty and strong, and is used to season almost every Khmer dish, eaten with rice or served as a dip."
+   },
+   "body": {
+    "en": "Why fish is fermented\n\nPrahok began as a way to keep fish for the months when fresh fish was scarce. It is salty and strong, and is used to season almost every Khmer dish, eaten with rice or served as a dip.\n\nPrahok, mam and kapi\n\nKhmer distinguishes fermented seafood by texture and ingredient. Prahok and kapi (shrimp paste) are smooth pastes; mam keeps solid pieces and is made with roasted red sticky rice and palm sugar, fermenting for over a year. Fermented roe is eaten with egg dishes.\n\nHow prahok is made\n\nVillage production removes the heads, tramples the fish to remove scales and entrails, washes and presses them, salts and sun-dries them for a day, then packs the fish to ferment. Two methods differ mainly in the fish used: small cyprinids or larger fish such as snakehead.",
+    "km": "ហេតុអ្វីបានជាផ្អាប់ត្រី\n\nប្រហុកចាប់ផ្ដើមជាវិធីរក្សាទុកត្រីសម្រាប់ខែដែលខ្វះត្រីស្រស់។ វាប្រៃ និងមានក្លិនខ្លាំង ហើយគេប្រើដាក់ស្ទើរគ្រប់ម្ហូបខ្មែរ បរិភោគជាមួយបាយ ឬធ្វើជាទឹកជ្រលក់។\n\nប្រហុក មាំ និងកាពិ\n\nភាសាខ្មែរបែងចែកគ្រឿងសមុទ្រផ្អាប់តាមសាច់ និងគ្រឿងផ្សំ។ ប្រហុក និងកាពិមានសាច់ម៉ដ្ឋ។ មាំនៅមានដុំៗ ហើយធ្វើជាមួយអង្ករដំណើបក្រហមលីង និងស្ករត្នោត ផ្អាប់ជាងមួយឆ្នាំ។ ពងត្រីផ្អាប់ត្រូវបរិភោគជាមួយម្ហូបពង។\n\nរបៀបធ្វើប្រហុក\n\nការផលិតតាមភូមិ គឺដកក្បាលត្រី ជាន់ដើម្បីដកស្រកា និងពោះវៀន លាង និងសង្កត់ទឹកចេញ ប្រឡាក់អំបិល និងហាលថ្ងៃមួយថ្ងៃ បន្ទាប់មកដាក់ទុកឲ្យផ្អាប់។ វិធីពីរខុសគ្នាដោយប្រភេទត្រី គឺត្រីតូចៗ ឬត្រីធំៗដូចជាត្រីរ៉ស់។"
+   },
+   "relatedDishIds": [
+    "dish-prahok-ktis",
+    "dish-teuk-kroeung",
+    "dish-samlor-korko",
+    "dish-sour-water-lily-fish-soup"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-prahok",
+    "src-wp-cambodian-cuisine"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-kampot-pepper",
+   "slug": "kampot-pepper",
+   "title": {
+    "km": "ម្រេចកំពត",
+    "en": "Kampot pepper"
+   },
+   "summary": {
+    "km": "ម្រេចកំពត ជាពូជម្រេច (Piper nigrum) ដែលដាំនៅខេត្តកំពត។ វាមានសិទ្ធិសម្គាល់ភូមិសាស្ត្រនៅកម្ពុជាតាំងពីឆ្នាំ២០១០ និងនៅសហភាពអឺរ៉ុបតាំងពីឆ្នាំ២០១៦។ ការដាំម្រេចនៅកម្ពុជាមានតាំងពីយ៉ាងហោចណាស់សតវត្សទី១៣។",
+    "en": "Kampot pepper is a cultivar of black pepper (Piper nigrum) grown in Kampot province. It has been a Geographical Indication in Cambodia since 2010 and in the European Union since 2016. Pepper cultivation in Cambodia dates back to at least the 13th century."
+   },
+   "body": {
+    "en": "A protected regional pepper\n\nKampot pepper is a cultivar of black pepper (Piper nigrum) grown in Kampot province. It has been a Geographical Indication in Cambodia since 2010 and in the European Union since 2016. Pepper cultivation in Cambodia dates back to at least the 13th century.\n\nGreen, black, white and red\n\nThe same plant gives green, black, white and red pepper depending on harvest and processing. Fresh green peppercorns are used in dishes such as Kampot pepper crab.",
+    "km": "ម្រេចប្រចាំតំបន់ដែលមានការការពារ\n\nម្រេចកំពត ជាពូជម្រេច (Piper nigrum) ដែលដាំនៅខេត្តកំពត។ វាមានសិទ្ធិសម្គាល់ភូមិសាស្ត្រនៅកម្ពុជាតាំងពីឆ្នាំ២០១០ និងនៅសហភាពអឺរ៉ុបតាំងពីឆ្នាំ២០១៦។ ការដាំម្រេចនៅកម្ពុជាមានតាំងពីយ៉ាងហោចណាស់សតវត្សទី១៣។\n\nម្រេចខ្ចី ខ្មៅ ស និងក្រហម\n\nដើមម្រេចតែមួយផ្ដល់ម្រេចខ្ចី ខ្មៅ ស និងក្រហម អាស្រ័យលើការប្រមូលផល និងការកែច្នៃ។ ម្រេចខ្ចីស្រស់ត្រូវប្រើក្នុងម្ហូបដូចជាក្ដាមឆាម្រេចកំពត។"
+   },
+   "relatedDishIds": [
+    "dish-beef-lok-lak",
+    "dish-pork-and-rice",
+    "dish-sweet-salty-pork-ribs"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-kampot-pepper",
+    "src-wp-cambodian-cuisine"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-khmer-royal-cuisine",
+   "slug": "khmer-royal-cuisine",
+   "title": {
+    "km": "ម្ហូបរាជវាំងខ្មែរ",
+    "en": "Khmer royal cuisine"
+   },
+   "summary": {
+    "km": "ម្ហូបខ្មែរត្រូវបានគេបែងចែកជាបីប្រភេទ៖ ម្ហូបជនបទ ម្ហូបវណ្ណៈខ្ពស់ និងម្ហូបរាជវាំង។ ភាពខុសគ្នាតិចជាងនៅថៃ ឬឡាវ។ ម្ហូបរាជវាំងប្រើគ្រឿងផ្សំល្អ និងចម្រុះជាង សាច់ច្រើនជាង និងបច្ចេកទេសល្អិតល្អន់ជាង។",
+    "en": "Cambodian cooking is often described in three types: rural, elite and royal. The differences are smaller than in Thailand or Laos; royal dishes use higher-quality and more varied ingredients, more meat and more elaborate techniques."
+   },
+   "body": {
+    "en": "Royal, elite and rural cooking\n\nCambodian cooking is often described in three types: rural, elite and royal. The differences are smaller than in Thailand or Laos; royal dishes use higher-quality and more varied ingredients, more meat and more elaborate techniques.\n\nPalace dishes in everyday life\n\nSeveral dishes of palace origin, such as amok trei, samlor korko, neang lao, muk mee and saraman curry, are now part of special-occasion banquets. In the 1800s separate palace kitchens prepared desserts, including carved fruit and jasmine-scented sweets.\n\nTwentieth-century royal cooks\n\nModern royal cuisine was shaped by King Norodom Sihanouk, Princess Mom Ket Kanya and Princess Norodom Rasmi Sobbhana, whose 1960 book The Culinary Art of Cambodia was republished in 2021.",
+    "km": "ម្ហូបរាជវាំង ម្ហូបវណ្ណៈខ្ពស់ និងម្ហូបជនបទ\n\nម្ហូបខ្មែរត្រូវបានគេបែងចែកជាបីប្រភេទ៖ ម្ហូបជនបទ ម្ហូបវណ្ណៈខ្ពស់ និងម្ហូបរាជវាំង។ ភាពខុសគ្នាតិចជាងនៅថៃ ឬឡាវ។ ម្ហូបរាជវាំងប្រើគ្រឿងផ្សំល្អ និងចម្រុះជាង សាច់ច្រើនជាង និងបច្ចេកទេសល្អិតល្អន់ជាង។\n\nម្ហូបរាជវាំងក្នុងជីវិតប្រចាំថ្ងៃ\n\nម្ហូបជាច្រើនដែលមានប្រភពពីរាជវាំង ដូចជាអាម៉ុកត្រី សម្លកកូរ ម៉ុកមី និងការីសារ៉ាម៉ាន់ ឥឡូវជាផ្នែកនៃពិធីជប់លៀង។ ក្នុងសតវត្សទី១៩ ផ្ទះបាយរាជវាំងដាច់ដោយឡែកបានរៀបចំបង្អែម រួមទាំងផ្លែឈើឆ្លាក់ និងបង្អែមក្លិនផ្កាម្លិះ។\n\nចុងភៅរាជវាំងសតវត្សទី២០\n\nម្ហូបរាជវាំងសម័យថ្មីត្រូវបានរៀបចំឡើងដោយព្រះបាទនរោត្តម សីហនុ ព្រះអង្គម្ចាស់ក្សត្រី ម៉ម កេតកញ្ញា និងព្រះអង្គម្ចាស់ក្សត្រី នរោត្តម រស្មីសោភ័ណ ដែលសៀវភៅ The Culinary Art of Cambodia ឆ្នាំ១៩៦០ របស់ព្រះអង្គ ត្រូវបានបោះពុម្ពឡើងវិញនៅឆ្នាំ២០២១។"
+   },
+   "relatedDishIds": [
+    "dish-fish-amok",
+    "dish-samlor-korko",
+    "dish-caramelized-pork-and-eggs"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-khmer-royal-cuisine",
+    "src-wp-cambodian-cuisine"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-cambodian-chinese-cuisine",
+   "slug": "cambodian-chinese-cuisine",
+   "title": {
+    "km": "ម្ហូបខ្មែរកាត់ចិន",
+    "en": "Cambodian Chinese (Sino-Khmer) cuisine"
+   },
+   "summary": {
+    "km": "ជនជាតិខ្មែរកាត់ចិនបានបង្កើតប្រពៃណីម្ហូបដែលផ្សំរវាងម្ហូបខ្មែរ ចិន និងវៀតណាម។ មុខម្ហូបប្រចាំថ្ងៃជាច្រើនដូចជា គុយទាវ មីឆា ស្ងោរមាន់ថ្នាំចិន និងខសាច់ជ្រូក ជាផ្នែកនៃប្រពៃណីនេះ។",
+    "en": "Chinese Cambodians developed a food tradition distinct from both Khmer and Chinese cooking, also shaped by Vietnamese foodways. Everyday noodles, rice porridge, and stir-fries—such as kuy teav, fried yellow noodles (mii char), herbal chicken soup, and caramelized pork (khor)—belong to this heritage."
+   },
+   "body": {
+    "en": "A distinct tradition\n\nChinese Cambodians developed a food tradition distinct from both Khmer and Chinese cooking, also shaped by Vietnamese and Chinese-Vietnamese foodways. Many breakfast and street foods, such as kuyteav, lort cha, num pao and cha kway, belong to it.\n\nBorrowed words and techniques\n\nKhmer borrowed cha (stir-fry), mi (wheat noodles) and kuyteav (from Teochew) along with the dishes. Frying pans became common in Khmer kitchens with frying adopted from Chinese cooking.",
+    "km": "ប្រពៃណីដាច់ដោយឡែក\n\nជនជាតិខ្មែរកាត់ចិនបានបង្កើតប្រពៃណីម្ហូបដែលខុសពីទាំងម្ហូបខ្មែរ និងម្ហូបចិន ហើយក៏ទទួលឥទ្ធិពលពីម្ហូបវៀតណាមដែរ។ អាហារពេលព្រឹក និងអាហារតាមផ្លូវជាច្រើន ដូចជាគុយទាវ លតឆា នំប៉ាវ និងឆាក្វៃ ជាផ្នែកនៃប្រពៃណីនេះ។\n\nពាក្យ និងបច្ចេកទេសដែលខ្ចី\n\nភាសាខ្មែរបានខ្ចីពាក្យ «ឆា» «មី» និង «គុយទាវ» (ពីភាសាចិនតេជីវ) រួមជាមួយម្ហូប។ ខ្ទះចៀនបានក្លាយជារបស់ទូទៅក្នុងផ្ទះបាយខ្មែរ ក្រោយពីទទួលយកការចៀនពីម្ហូបចិន។"
+   },
+   "relatedDishIds": [
+    "dish-kuy-teav",
+    "dish-fried-noodles",
+    "dish-chinese-herbal-chicken-soup",
+    "dish-hand-torn-cabbage-stir-fry",
+    "dish-caramelized-pork-and-eggs"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-chinese-cuisine",
+    "src-wp-cambodian-cuisine",
+    "src-wp-kuyteav"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-rice-in-cambodia",
+   "slug": "rice-in-cambodia",
+   "title": {
+    "km": "អង្ករក្នុងម្ហូបខ្មែរ",
+    "en": "Rice in Cambodian food"
+   },
+   "summary": {
+    "km": "បាយ និងត្រីទឹកសាប ជាអាហារសំខាន់បំផុតពីរមុខក្នុងរបបអាហារខ្មែរ ហើយគេបរិភោគបាយស្ទើរគ្រប់ពេល។ គេជឿថាដូនតាខ្មែរបានដាំស្រូវនៅតំបន់នេះតាំងពី ៥០០០–២០០០ ឆ្នាំមុនគ្រិស្តសករាជ។",
+    "en": "Rice and freshwater fish are the two most important foods in the Cambodian diet, and rice is eaten at almost every meal. Ancestors of the Khmer are believed to have grown rice in the area since 5000–2000 BCE."
+   },
+   "body": {
+    "en": "A meal is rice\n\nRice and freshwater fish are the two most important foods in the Cambodian diet, and rice is eaten at almost every meal. Ancestors of the Khmer are believed to have grown rice in the area since 5000–2000 BCE.\n\nVarieties\n\nAccording to the International Rice Research Institute there are about 2,000 rice varieties indigenous to Cambodia. Malys Angkor fragrant rice has won international best-rice awards.",
+    "km": "អាហារគឺបាយ\n\nបាយ និងត្រីទឹកសាប ជាអាហារសំខាន់បំផុតពីរមុខក្នុងរបបអាហារខ្មែរ ហើយគេបរិភោគបាយស្ទើរគ្រប់ពេល។ គេជឿថាដូនតាខ្មែរបានដាំស្រូវនៅតំបន់នេះតាំងពី ៥០០០–២០០០ ឆ្នាំមុនគ្រិស្តសករាជ។\n\nពូជស្រូវ\n\nយោងតាមវិទ្យាស្ថានស្រាវជ្រាវស្រូវអន្តរជាតិ មានពូជស្រូវក្នុងស្រុកប្រហែល ២០០០ ពូជនៅកម្ពុជា។ អង្ករក្រអូបម្លិះអង្គរ ធ្លាប់ឈ្នះពានរង្វាន់អង្ករល្អបំផុតលើពិភពលោក។"
+   },
+   "relatedDishIds": [
+    "dish-chicken-rice-porridge",
+    "dish-pork-and-rice",
+    "dish-fried-rice",
+    "dish-num-banhchok"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-fish-and-meat",
+   "slug": "fish-and-meat",
+   "title": {
+    "km": "ត្រី សាច់ និងប្រូតេអ៊ីនផ្សេងៗ",
+    "en": "Fish, meat and other proteins"
+   },
+   "summary": {
+    "km": "មានប្រភេទត្រីជាង ៩០០ ប្រភេទនៅកម្ពុជា ហើយត្រី និងផលិតផលត្រីត្រូវបានបរិភោគពីរទៅបីដងក្នុងមួយថ្ងៃ ទាំងស្រស់ ចៀន ងៀត ឆ្អើរ ឬផ្អាប់។ ចុងភៅ លូ ម៉េង បានប៉ាន់ស្មានថាម្ហូបខ្មែរ ៤០–៥០% ប្រើត្រី។",
+    "en": "More than 900 fish species are found in Cambodia, and fish and fish products are eaten two to three times a day, fresh, fried, dried, smoked or fermented. Chef Luu Meng has estimated that 40–50% of Cambodian dishes use fish."
+   },
+   "body": {
+    "en": "Fish two or three times a day\n\nMore than 900 fish species are found in Cambodia, and fish and fish products are eaten two to three times a day, fresh, fried, dried, smoked or fermented. Chef Luu Meng has estimated that 40–50% of Cambodian dishes use fish.\n\nMeat and less common foods\n\nMeat has become much more common since the 1980s, especially around the capital. Frogs, turtles and arthropods such as tarantulas, crickets and water bugs are also eaten; fried insects are sold as street food.",
+    "km": "ត្រីពីរបីដងក្នុងមួយថ្ងៃ\n\nមានប្រភេទត្រីជាង ៩០០ ប្រភេទនៅកម្ពុជា ហើយត្រី និងផលិតផលត្រីត្រូវបានបរិភោគពីរទៅបីដងក្នុងមួយថ្ងៃ ទាំងស្រស់ ចៀន ងៀត ឆ្អើរ ឬផ្អាប់។ ចុងភៅ លូ ម៉េង បានប៉ាន់ស្មានថាម្ហូបខ្មែរ ៤០–៥០% ប្រើត្រី។\n\nសាច់ និងអាហារមិនសូវទូទៅ\n\nតាំងពីទសវត្សរ៍១៩៨០ មក សាច់កាន់តែទូទៅ ជាពិសេសនៅជុំវិញរាជធានី។ គេក៏បរិភោគកង្កែប អណ្ដើក និងសត្វដូចជាអាពីង ចង្រិត និងសត្វល្អិតទឹកដែរ ហើយសត្វល្អិតបំពងត្រូវលក់ជាអាហារតាមផ្លូវ។"
+   },
+   "relatedDishIds": [
+    "dish-fish-amok",
+    "dish-sour-fish-soup",
+    "dish-sour-water-lily-fish-soup",
+    "dish-dried-fish-watermelon",
+    "dish-fried-fish-ginger-soybeans"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-kitchen-and-utensils",
+   "slug": "kitchen-and-utensils",
+   "title": {
+    "km": "ផ្ទះបាយខ្មែរប្រពៃណី",
+    "en": "The traditional Khmer kitchen"
+   },
+   "summary": {
+    "km": "ផ្ទះបាយជនបទខ្មែរ ច្រើនតែស្ថិតនៅកន្លែងមានខ្យល់ចេញចូល ជិតតែដាច់ពីផ្ទះ ដើម្បីកុំឲ្យផ្សែងអុស និងក្លិនធ្វើម្ហូបចូលផ្ទះ។ ឧបករណ៍ត្រូវព្យួរលើជញ្ជាំងងាយយក។",
+    "en": "Rural Khmer kitchens are usually set in an airy spot close to but separate from the house, so that wood smoke and cooking smells stay away from the living area. Utensils hang on the walls for easy reach."
+   },
+   "body": {
+    "en": "Kitchen layout\n\nRural Khmer kitchens are usually set in an airy spot close to but separate from the house, so that wood smoke and cooking smells stay away from the living area. Utensils hang on the walls for easy reach.\n\nEssential tools\n\nThe essential tools are a mortar and pestle for kroeung, a bamboo sieve for prahok and tamarind, earthen stoves, a coconut grater, earthen pots for rice, soup and water, jars for prahok and kapi, and bamboo baskets for vegetables. Aluminium pots have replaced much earthenware, and frying pans are common.\n\nAncient records\n\nA bas-relief on the south wall of the Bayon temple shows a Khmer kitchen with utensils still used today. Archaeologist Claude Jacques notes that no Angkorian kitchen survives; the bas-reliefs and Zhou Daguan’s account are the only records.",
+    "km": "ប្លង់ផ្ទះបាយ\n\nផ្ទះបាយជនបទខ្មែរ ច្រើនតែស្ថិតនៅកន្លែងមានខ្យល់ចេញចូល ជិតតែដាច់ពីផ្ទះ ដើម្បីកុំឲ្យផ្សែងអុស និងក្លិនធ្វើម្ហូបចូលផ្ទះ។ ឧបករណ៍ត្រូវព្យួរលើជញ្ជាំងងាយយក។\n\nឧបករណ៍សំខាន់ៗ\n\nឧបករណ៍សំខាន់ៗរួមមាន ត្បាល់ និងអង្រែសម្រាប់បុកគ្រឿង កញ្ច្រែងឫស្សីសម្រាប់ច្រោះប្រហុក និងអម្ពិល ចង្ក្រានដី ឧបករណ៍កោសដូង ឆ្នាំងដីសម្រាប់ដាំបាយ ស្លសម្ល និងដាក់ទឹក ពាងសម្រាប់ដាក់ប្រហុក និងកាពិ និងល្អីឫស្សីសម្រាប់ដាក់បន្លែ។ ឆ្នាំងអាលុយមីញ៉ូមបានជំនួសឆ្នាំងដីច្រើន ហើយខ្ទះចៀនក៏ទូទៅដែរ។\n\nកំណត់ត្រាបុរាណ\n\nចម្លាក់លើជញ្ជាំងខាងត្បូងនៃប្រាសាទបាយ័ន បង្ហាញផ្ទះបាយខ្មែរដែលមានឧបករណ៍ដែលនៅប្រើសព្វថ្ងៃ។ អ្នកបុរាណវិទូ ក្លូដ ហ្សាក់ កត់សម្គាល់ថា គ្មានផ្ទះបាយសម័យអង្គរណាមួយនៅសល់ទេ ក្រៅពីចម្លាក់ និងកំណត់ត្រារបស់ជីវ តាក្វាន់។"
+   },
+   "relatedDishIds": [
+    "dish-samlor-korko",
+    "dish-pounded-long-bean-salad",
+    "dish-pounded-grilled-eggplant",
+    "dish-teuk-kroeung"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-meals-and-etiquette",
+   "slug": "meals-and-etiquette",
+   "title": {
+    "km": "អាហារ និងសុជីវធម៌ក្នុងការបរិភោគ",
+    "en": "Meals and eating etiquette"
+   },
+   "summary": {
+    "km": "ជាធម្មតា គេធ្វើម្ហូបស្រស់បីពេលក្នុងមួយថ្ងៃ ប៉ុន្តែនៅជនបទ ខ្លះបរិភោគតែពេលព្រឹក និងពេលល្ងាច។ អាហារពេលព្រឹកច្រើនជាបបរ ឬបាយជាមួយត្រីងៀត នំបុ័ងជាមួយទឹកដោះគោខាប់ ឬគុយទាវ។",
+    "en": "Meals are usually freshly cooked three times a day, though in rural areas only breakfast and dinner may be eaten. Breakfast is often rice porridge or rice with dried salted fish, a baguette with condensed milk, or noodle soup."
+   },
+   "body": {
+    "en": "A day of meals\n\nMeals are usually freshly cooked three times a day, though in rural areas only breakfast and dinner may be eaten. Breakfast is often rice porridge or rice with dried salted fish, a baguette with condensed milk, or noodle soup.\n\nBalance across the table\n\nAll dishes are served at the same time. Balance comes from combining dishes, for example a sour soup, a salty fish, fried vegetables and plain rice, rather than putting every flavour in one dish.\n\nHands, spoons and chopsticks\n\nKhmer food was traditionally eaten with the hands. Spoons and forks, introduced by the French, are used for rice and soups; chopsticks, introduced by the Chinese, are used only for noodles. Knives are rarely needed at the table.",
+    "km": "អាហារក្នុងមួយថ្ងៃ\n\nជាធម្មតា គេធ្វើម្ហូបស្រស់បីពេលក្នុងមួយថ្ងៃ ប៉ុន្តែនៅជនបទ ខ្លះបរិភោគតែពេលព្រឹក និងពេលល្ងាច។ អាហារពេលព្រឹកច្រើនជាបបរ ឬបាយជាមួយត្រីងៀត នំបុ័ងជាមួយទឹកដោះគោខាប់ ឬគុយទាវ។\n\nតុល្យភាពនៅលើតុ\n\nម្ហូបទាំងអស់ត្រូវដាក់លើតុក្នុងពេលតែមួយ។ តុល្យភាពរសជាតិបានមកពីការផ្សំម្ហូបច្រើនមុខ ឧទាហរណ៍ សម្លជូរ ត្រីប្រៃ បន្លែឆា និងបាយស ជាជាងដាក់គ្រប់រសជាតិក្នុងម្ហូបតែមួយ។\n\nដៃ ស្លាបព្រា និងចង្កឹះ\n\nតាមប្រពៃណី គេបរិភោគម្ហូបខ្មែរដោយដៃ។ ស្លាបព្រា និងសម ដែលបារាំងនាំចូល ប្រើសម្រាប់បាយ និងសម្ល។ ចង្កឹះ ដែលចិននាំចូល ប្រើសម្រាប់តែមីប៉ុណ្ណោះ។ កាំបិតកម្រប្រើនៅលើតុ។"
+   },
+   "relatedDishIds": [
+    "dish-chicken-rice-porridge",
+    "dish-kuy-teav",
+    "dish-pork-and-rice",
+    "dish-dried-fish-watermelon",
+    "dish-sour-fish-soup"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-food-diplomacy",
+   "slug": "food-diplomacy",
+   "title": {
+    "km": "ការទូតម្ហូបអាហាររបស់កម្ពុជា",
+    "en": "Cambodia’s food diplomacy"
+   },
+   "summary": {
+    "km": "នៅខែធ្នូ ឆ្នាំ២០២០ ក្រសួងការបរទេស និងសហប្រតិបត្តិការអន្តរជាតិ បានដាក់ចេញយុទ្ធនាការការទូតម្ហូបអាហារ ដើម្បីផ្សព្វផ្សាយម្ហូបដូចជា ប្រហុក អាម៉ុកត្រី ញាំក្រូចថ្លុង សម្លកកូរ សម្លខ្ទិះ ប្រហុកខ្ទិះ និងនំបញ្ចុក ហើយបានចាប់ផ្ដើមបណ្ដុះបណ្ដាលចុងភៅសម្រាប់ស្ថានទូតកម្ពុជា។",
+    "en": "In December 2020 the Ministry of Foreign Affairs and International Cooperation launched a food diplomacy campaign promoting dishes such as prahok, fish amok, pomelo salad, samlor korko, samlor ktis, prahok ktis and num banhchok, and began training cooks for Cambodian embassies."
+   },
+   "body": {
+    "en": "Food Diplomacy 2021–2023\n\nIn December 2020 the Ministry of Foreign Affairs and International Cooperation launched a food diplomacy campaign promoting dishes such as prahok, fish amok, pomelo salad, samlor korko, samlor ktis, prahok ktis and num banhchok, and began training cooks for Cambodian embassies.\n\nThe Taste of Angkor\n\nIn 2021 the ministry published The Taste of Angkor, a cookbook for diplomatic missions reported to contain 38 recipes; it won Gourmand World Cookbook Awards in 2021 and 2022.",
+    "km": "ការទូតម្ហូបអាហារ ២០២១–២០២៣\n\nនៅខែធ្នូ ឆ្នាំ២០២០ ក្រសួងការបរទេស និងសហប្រតិបត្តិការអន្តរជាតិ បានដាក់ចេញយុទ្ធនាការការទូតម្ហូបអាហារ ដើម្បីផ្សព្វផ្សាយម្ហូបដូចជា ប្រហុក អាម៉ុកត្រី ញាំក្រូចថ្លុង សម្លកកូរ សម្លខ្ទិះ ប្រហុកខ្ទិះ និងនំបញ្ចុក ហើយបានចាប់ផ្ដើមបណ្ដុះបណ្ដាលចុងភៅសម្រាប់ស្ថានទូតកម្ពុជា។\n\nសៀវភៅ The Taste of Angkor\n\nនៅឆ្នាំ២០២១ ក្រសួងបានបោះពុម្ពសៀវភៅម្ហូប The Taste of Angkor សម្រាប់បេសកកម្មការទូត ដែលត្រូវបានរាយការណ៍ថាមានរូបមន្ត ៣៨ ហើយបានឈ្នះពានរង្វាន់ Gourmand World Cookbook Awards ក្នុងឆ្នាំ២០២១ និង២០២២។"
+   },
+   "relatedDishIds": [
+    "dish-fish-amok",
+    "dish-samlor-korko",
+    "dish-prahok-ktis",
+    "dish-num-banhchok",
+    "dish-green-mango-salad"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-khmertimes-taste-of-angkor-2022"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-khmer-krom-cuisine",
+   "slug": "khmer-krom-cuisine",
+   "title": {
+    "km": "ម្ហូបខ្មែរក្រោម និងដីសណ្ដទន្លេមេគង្គ",
+    "en": "Khmer Krom cuisine and the Mekong Delta"
+   },
+   "summary": {
+    "km": "ចាប់ពីសតវត្សទី១៨ គ្រឿងទេស ការី និងអាហារផ្អាប់របស់ខ្មែរក្រោមនៅដីសណ្ដទន្លេមេគង្គ បានជះឥទ្ធិពលលើម្ហូបភាគខាងត្បូងវៀតណាម។ ម្ហូបខ្មែរក្រោមត្រូវបានអ្នកជិតខាងវៀតណាម និងចិនទទួលយក ហើយខ្មែរក្រោមក៏បានទទួលយកម្ហូបរបស់ពួកគេវិញដែរ។",
+    "en": "From the 18th century, the spices, curries and fermented foods of the Khmer Krom of the Mekong Delta influenced the cooking of southern Vietnam. Khmer Krom dishes were adopted by Vietnamese and Chinese neighbours, and the Khmer Krom in turn adopted dishes such as lẩu mắm and canh chua."
+   },
+   "body": {
+    "en": "Two-way influence\n\nFrom the 18th century, the spices, curries and fermented foods of the Khmer Krom of the Mekong Delta influenced the cooking of southern Vietnam. Khmer Krom dishes were adopted by Vietnamese and Chinese neighbours, and the Khmer Krom in turn adopted dishes such as lẩu mắm and canh chua.\n\nRecording Khmer Krom recipes\n\nA large online collection, Khmer Krom Recipes by Mylinh Nakry, published hundreds of recipes from 2002; archived copies record about 560 numbered recipe pages. The site is offline and its content is under copyright, so it is listed only as a research lead.",
+    "km": "ឥទ្ធិពលទៅវិញទៅមក\n\nចាប់ពីសតវត្សទី១៨ គ្រឿងទេស ការី និងអាហារផ្អាប់របស់ខ្មែរក្រោមនៅដីសណ្ដទន្លេមេគង្គ បានជះឥទ្ធិពលលើម្ហូបភាគខាងត្បូងវៀតណាម។ ម្ហូបខ្មែរក្រោមត្រូវបានអ្នកជិតខាងវៀតណាម និងចិនទទួលយក ហើយខ្មែរក្រោមក៏បានទទួលយកម្ហូបរបស់ពួកគេវិញដែរ។\n\nការកត់ត្រារូបមន្តខ្មែរក្រោម\n\nបណ្ដុំរូបមន្តតាមអនឡាញដ៏ធំមួយ Khmer Krom Recipes របស់ Mylinh Nakry បានផ្សព្វផ្សាយរូបមន្តរាប់រយ ចាប់ពីឆ្នាំ២០០២ ហើយច្បាប់ចម្លងក្នុងបណ្ណសារមានទំព័ររូបមន្តប្រហែល ៥៦០។ គេហទំព័រនេះលែងដំណើរការ ហើយមានសិទ្ធិអ្នកនិពន្ធ ដូច្នេះវាត្រូវបានកត់ត្រាជាប្រភពស្រាវជ្រាវប៉ុណ្ណោះ។"
+   },
+   "relatedDishIds": [
+    "dish-sour-fish-soup",
+    "dish-sour-water-lily-fish-soup",
+    "dish-prahok-ktis",
+    "dish-num-banhchok"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-cambodian-cuisine",
+    "src-wp-chha-trob",
+    "src-khmerkromrecipes-archive"
+   ],
+   "publicationState": "published"
+  },
+  {
+   "id": "cult-festival-food",
+   "slug": "festival-food",
+   "title": {
+    "km": "អាហារក្នុងពិធីបុណ្យខ្មែរ",
+    "en": "Food of the Cambodian festivals"
+   },
+   "summary": {
+    "km": "បុណ្យភ្ជុំបិណ្ឌ ដែលមានន័យថា “ការប្រមូលបាយជាដុំ” ជាពិធីបុណ្យដប់ប្រាំថ្ងៃ បញ្ចប់នៅថ្ងៃទី១៥ រោច ខែភទ្របទ។ គ្រួសាររៀបចំអាហារប្រគេនព្រះសង្ឃនៅវត្តសម្រាប់ឧទ្ទិសកុសលដល់បុព្វការីជន រួមទាំងការបោះបាយបិណ្ឌតាមប្រពៃណីភូមិស្រុក។",
+    "en": "Pchum Ben, whose name means “balled rice gathering”, is a fifteen-day festival ending on the fifteenth day of the tenth month of the Khmer calendar, at the end of the Buddhist Lent. Families make food offerings at temples for ancestors, including rice balls thrown through the air or into an empty field in some rural traditions, and offerings to the monks."
+   },
+   "body": {
+    "en": "Pchum Ben\n\nPchum Ben, whose name means “balled rice gathering”, is a fifteen-day festival ending on the fifteenth day of the tenth month of the Khmer calendar, at the end of the Buddhist Lent. Families make food offerings at temples for ancestors, including rice balls thrown through the air or into an empty field in some rural traditions, and offerings to the monks.\n\nKhmer New Year\n\nKhmer New Year begins on 13 or 14 April, at the end of the harvest and before the rains. Families prepare special dishes; one is kralan, a cake of steamed rice mixed with beans or peas, grated coconut and coconut milk, stuffed into a bamboo stick and slowly roasted.\n\nBon Om Touk\n\nThe Water and Moon Festival falls on the full moon of the Khmer month Kadeuk, at the end of the rains and the reversal of the Tonle Sap river. On the second day, families eat ambok, rice fried in its husk and pounded soft, mixed with banana and coconut juice and eaten at midnight.",
+    "km": "បុណ្យភ្ជុំបិណ្ឌ\n\nបុណ្យភ្ជុំបិណ្ឌ ដែលមានន័យថា “ការប្រមូលបាយជាដុំ” ជាពិធីបុណ្យដប់ប្រាំថ្ងៃ បញ្ចប់នៅថ្ងៃទីដប់ប្រាំនៃខែទីដប់តាមប្រតិទិនខ្មែរ នៅចុងបំផុតនៃវស្សានៈ។ គ្រួសាររៀបចំអាហារប្រគេនព្រះសង្ឃនៅវត្តសម្រាប់ឧទ្ទិសកុសលដល់បុព្វការីជន រួមទាំងការបោះបាយបិណ្ឌតាមប្រពៃណីភូមិស្រុក។\n\nបុណ្យចូលឆ្នាំខ្មែរ\n\nបុណ្យចូលឆ្នាំខ្មែរ ចាប់ផ្ដើមនៅថ្ងៃទី១៣ ឬទី១៤ ខែមេសា នៅចុងរដូវច្រូតកាត់ និងមុនរដូវវស្សា។ គ្រួសាររៀបចំម្ហូបពិសេស។ មួយក្នុងនោះគឺក្រឡាន ជានំធ្វើពីបាយដំណើប លាយសណ្ដែក ដូងកោស និងខ្ទិះដូង ញាត់ក្នុងបំពង់ឫស្សី ហើយដុតថ្នមៗ។\n\nបុណ្យអុំទូក\n\nបុណ្យអុំទូក ធ្លាក់នៅថ្ងៃពេញបូណ៌មីខែកត្តិក នៅចុងរដូវវស្សា និងពេលទន្លេសាបប្រែទិស។ នៅថ្ងៃទីពីរ គ្រួសារបរិភោគអំបុក គឺស្រូវលីងទាំងសំបក ហើយបុកឲ្យទន់ លាយជាមួយចេក និងទឹកដូង ហើយបរិភោគនៅពេលអាធ្រាត្រ។"
+   },
+   "relatedDishIds": [
+    "dish-caramelized-pork-and-eggs",
+    "dish-fish-amok",
+    "dish-samlor-korko",
+    "dish-num-banhchok",
+    "dish-grilled-pressed-bananas"
+   ],
+   "relatedIngredientIds": [],
+   "sourceIds": [
+    "src-wp-pchum-ben",
+    "src-wp-cambodian-new-year",
+    "src-wp-bon-om-touk",
+    "src-wp-cambodian-cuisine"
+   ],
+   "publicationState": "published"
+  }
+ ]
+}

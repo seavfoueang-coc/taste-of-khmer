@@ -1,0 +1,1195 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "collection": "ingredients"
+ },
+ "items": [
+  {
+   "id": "ing-cucumber",
+   "name": {
+    "km": "ត្រសក់",
+    "en": "Cucumber"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-salt",
+   "name": {
+    "km": "អំបិល",
+    "en": "Salt"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-garlic",
+   "name": {
+    "km": "ខ្ទឹមស",
+    "en": "Garlic"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-soy-sauce",
+   "name": {
+    "km": "ទឹកស៊ីអ៊ីវ",
+    "en": "Soy sauce"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-lime-juice",
+   "name": {
+    "km": "ទឹកក្រូចឆ្មា",
+    "en": "Lime juice"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-sugar",
+   "name": {
+    "km": "ស្ករស",
+    "en": "Sugar"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-red-chili",
+   "name": {
+    "km": "ម្ទេសក្រហម",
+    "en": "Red chili"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-roasted-peanuts",
+   "name": {
+    "km": "សណ្ដែកដីលីង",
+    "en": "Roasted peanuts"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-coriander",
+   "name": {
+    "km": "ជីវ៉ាន់ស៊ុយ",
+    "en": "Coriander"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-egg",
+   "name": {
+    "km": "ពងមាន់",
+    "en": "Egg"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-fresh-milk",
+   "name": {
+    "km": "ទឹកដោះគោឆៅ",
+    "en": "Fresh milk"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-salted-butter",
+   "name": {
+    "km": "ប៊ឺប្រៃ",
+    "en": "Salted butter"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-black-pepper",
+   "name": {
+    "km": "ម្រេច",
+    "en": "Black pepper"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-spring-onion",
+   "name": {
+    "km": "ស្លឹកខ្ទឹម",
+    "en": "Spring onion"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-cooked-rice",
+   "name": {
+    "km": "បាយ",
+    "en": "Cooked rice"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-canned-tuna",
+   "name": {
+    "km": "ត្រីធូណាកំប៉ុង",
+    "en": "Canned tuna"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-mayonnaise",
+   "name": {
+    "km": "ម៉ាយ៉ូណេស",
+    "en": "Mayonnaise"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-fried-shallots",
+   "name": {
+    "km": "ខ្ទឹមក្រហមបំពង",
+    "en": "Fried shallots"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-sesame-seeds",
+   "name": {
+    "km": "ល្ង",
+    "en": "Sesame seeds"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-seasoned-seaweed-sheets",
+   "name": {
+    "km": "សារាយសមុទ្របន្ទះ",
+    "en": "Seasoned seaweed sheets"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-saom-leaves",
+   "name": {
+    "km": "ស្លឹកស្អំ",
+    "en": "Saom (acacia) leaves"
+   },
+   "aliases": [
+    "Saomleaves"
+   ]
+  },
+  {
+   "id": "ing-fish-sauce",
+   "name": {
+    "km": "ទឹកត្រី",
+    "en": "Fish sauce"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-chicken-stock-powder",
+   "name": {
+    "km": "ម្សៅស៊ុប",
+    "en": "Chicken stock powder"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-cooking-oil",
+   "name": {
+    "km": "ប្រេងឆា",
+    "en": "Cooking oil"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-banana",
+   "name": {
+    "km": "ចេក",
+    "en": "Banana"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-rolled-oats",
+   "name": {
+    "km": "អូត",
+    "en": "Rolled oats"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-sliced-bread",
+   "name": {
+    "km": "នំប៉័ងជ្រុង",
+    "en": "Sliced bread"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-sweet-corn-kernels",
+   "name": {
+    "km": "គ្រាប់ពោត",
+    "en": "Sweet corn kernels"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-melting-cheese",
+   "name": {
+    "km": "ឈីស",
+    "en": "Melting cheese"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-sweetened-condensed-milk",
+   "name": {
+    "km": "ទឹកដោះគោខាប់",
+    "en": "Sweetened condensed milk"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-red-onion",
+   "name": {
+    "km": "ខ្ទឹមបារាំងពណ៌ស្វាយ",
+    "en": "Red onion"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-dill",
+   "name": {
+    "km": "ជីរណាបារាំង",
+    "en": "Dill"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-plain-greek-yogurt",
+   "name": {
+    "km": "យ៉ាអួរក្រិក",
+    "en": "Plain Greek yogurt"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-honey",
+   "name": {
+    "km": "ទឹកឃ្មុំ",
+    "en": "Honey"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-duck-egg",
+   "name": {
+    "km": "ពងទា",
+    "en": "Duck egg"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-frying-flour",
+   "name": {
+    "km": "ម្សៅឆា",
+    "en": "Frying flour"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-water",
+   "name": {
+    "km": "ទឹក",
+    "en": "Water"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-vanilla-extract",
+   "name": {
+    "km": "ក្លិនវ៉ានីឡា",
+    "en": "Vanilla extract"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-fresh-berries",
+   "name": {
+    "km": "ផ្លែប៊ឺរី",
+    "en": "Fresh berries"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-icing-sugar",
+   "name": {
+    "km": "ស្ករសម៉ត់",
+    "en": "Icing sugar"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-fresh-yellow-noodles",
+   "name": {
+    "km": "មីលឿង",
+    "en": "Fresh yellow noodles"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-chinese-kale",
+   "name": {
+    "km": "ខាត់ណា",
+    "en": "Chinese kale"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-oyster-sauce",
+   "name": {
+    "km": "ប្រេងខ្យង",
+    "en": "Oyster sauce"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-cabbage",
+   "name": {
+    "km": "ស្ពៃក្ដោប",
+    "en": "Cabbage"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-dried-chili",
+   "name": {
+    "km": "ម្ទេសក្រៀម",
+    "en": "Dried chili"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-vinegar",
+   "name": {
+    "km": "ទឹកខ្មេះ",
+    "en": "Vinegar"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-cornstarch",
+   "name": {
+    "km": "ម្សៅពោត",
+    "en": "Cornstarch"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-all-purpose-flour",
+   "name": {
+    "km": "ម្សៅមី",
+    "en": "All-purpose flour"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-baking-powder",
+   "name": {
+    "km": "ម្សៅដុតនំ",
+    "en": "Baking powder"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-pig-ear",
+   "name": {
+    "km": "ត្រចៀកជ្រូក",
+    "en": "Pig ear"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-shallot",
+   "name": {
+    "km": "ខ្ទឹមក្រហម",
+    "en": "Shallot"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-tomato",
+   "name": {
+    "km": "ប៉េងប៉ោះ",
+    "en": "Tomato"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-chinese-celery",
+   "name": {
+    "km": "ជីតាំងអោ",
+    "en": "Chinese celery"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-toasted-chili-flakes",
+   "name": {
+    "km": "ម្ទេសលីងម៉ដ្ឋ",
+    "en": "Toasted chili flakes"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-minced-pork",
+   "name": {
+    "km": "សាច់ជ្រូកចិញ្ច្រាំ",
+    "en": "Minced pork"
+   },
+   "aliases": [
+    "ground pork"
+   ]
+  },
+  {
+   "id": "ing-tortilla-wrap",
+   "name": {
+    "km": "នំបុ័ងបន្ទះ",
+    "en": "Tortilla wrap"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-ketchup",
+   "name": {
+    "km": "ទឹកប៉េងប៉ោះ (Ketchup)",
+    "en": "Ketchup"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-ham",
+   "name": {
+    "km": "សាច់ហាំ",
+    "en": "Ham"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-chili-oil",
+   "name": {
+    "km": "ប្រេងម្ទេសឆា",
+    "en": "Chili oil (with chili flakes)"
+   },
+   "aliases": [
+    "Chili oil"
+   ]
+  },
+  {
+   "id": "ing-sesame-oil",
+   "name": {
+    "km": "ប្រេងល្ង",
+    "en": "Sesame oil"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-morning-glory",
+   "name": {
+    "km": "ត្រកួន",
+    "en": "Morning glory"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-pork-belly",
+   "name": {
+    "km": "សាច់ជ្រូកបីជាន់",
+    "en": "Pork belly"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-green-mango",
+   "name": {
+    "km": "ស្វាយខ្ចី",
+    "en": "Green mango"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-smoked-fish",
+   "name": {
+    "km": "ត្រីឆ្អើរ",
+    "en": "Smoked fish"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-palm-sugar",
+   "name": {
+    "km": "ស្ករត្នោត",
+    "en": "Palm sugar"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-thai-basil",
+   "name": {
+    "km": "ជីរនាងវង",
+    "en": "Thai basil"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-luffa",
+   "name": {
+    "km": "ននោង",
+    "en": "Luffa"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-onion",
+   "name": {
+    "km": "ខ្ទឹមបារាំង",
+    "en": "Onion"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-green-beans",
+   "name": {
+    "km": "សណ្ដែកបារាំង",
+    "en": "Green beans"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-pork",
+   "name": {
+    "km": "សាច់ជ្រូក",
+    "en": "Pork"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-pork-offal",
+   "name": {
+    "km": "គ្រឿងក្នុងជ្រូក",
+    "en": "Pork offal"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-toasted-rice-powder",
+   "name": {
+    "km": "អង្ករលីងបុក",
+    "en": "Toasted rice powder"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-mint",
+   "name": {
+    "km": "ជីរអង្កាម",
+    "en": "Mint"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-long-beans",
+   "name": {
+    "km": "សណ្ដែកកួរ",
+    "en": "Long beans"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-prahok",
+   "name": {
+    "km": "ប្រហុក",
+    "en": "Prahok (fish paste)"
+   },
+   "aliases": [
+    "Prahok",
+    "prahok"
+   ]
+  },
+  {
+   "id": "ing-dried-shrimp",
+   "name": {
+    "km": "បង្គាក្រៀម",
+    "en": "Dried shrimp"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-pork-blood-curd",
+   "name": {
+    "km": "ឈាមជ្រូក",
+    "en": "Pork blood curd"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-garlic-chives",
+   "name": {
+    "km": "គូឆាយ",
+    "en": "Garlic chives"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-ginger",
+   "name": {
+    "km": "ខ្ញី",
+    "en": "Ginger"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-napa-cabbage",
+   "name": {
+    "km": "ស្ពៃបូកគោ",
+    "en": "Napa cabbage"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-salted-dried-fish",
+   "name": {
+    "km": "ត្រីងៀត",
+    "en": "Salted dried fish"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-watermelon",
+   "name": {
+    "km": "ឪឡឹក",
+    "en": "Watermelon"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-carrot",
+   "name": {
+    "km": "ការ៉ុត",
+    "en": "Carrot"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-chicken",
+   "name": {
+    "km": "សាច់មាន់",
+    "en": "Chicken"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-coconut-milk",
+   "name": {
+    "km": "ខ្ទិះដូង",
+    "en": "Coconut milk"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-broccoli",
+   "name": {
+    "km": "ផ្កាខាត់ណាខៀវ",
+    "en": "Broccoli"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-baby-corn",
+   "name": {
+    "km": "ពោតបារាំង",
+    "en": "Baby corn"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-snow-peas",
+   "name": {
+    "km": "សណ្ដែកហោឡាំងតាវ",
+    "en": "Snow peas"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-dried-seaweed",
+   "name": {
+    "km": "ជីឆាយ",
+    "en": "Dried seaweed (for soup)"
+   },
+   "aliases": [
+    "Dried seaweed"
+   ]
+  },
+  {
+   "id": "ing-egg-tofu",
+   "name": {
+    "km": "តៅហ៊ូស៊ុត",
+    "en": "Egg tofu"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-fried-garlic",
+   "name": {
+    "km": "ខ្ទឹមសបំពង",
+    "en": "Fried garlic"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-small-fish",
+   "name": {
+    "km": "កូនត្រី",
+    "en": "Small fish"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-water-lily-stem",
+   "name": {
+    "km": "ព្រលិត",
+    "en": "Water lily stem"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-tamarind",
+   "name": {
+    "km": "អម្ពិល",
+    "en": "Tamarind"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-lemongrass",
+   "name": {
+    "km": "ស្លឹកគ្រៃ",
+    "en": "Lemongrass"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-rice-paddy-herb",
+   "name": {
+    "km": "ម្អម",
+    "en": "Rice paddy herb"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-shrimp",
+   "name": {
+    "km": "បង្គា",
+    "en": "Shrimp"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-coconut-cream",
+   "name": {
+    "km": "ខ្ទិះដូងខាប់",
+    "en": "Coconut cream"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-fish",
+   "name": {
+    "km": "ត្រី",
+    "en": "Fish"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-pineapple",
+   "name": {
+    "km": "ម្នាស់",
+    "en": "Pineapple"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-thai-eggplant",
+   "name": {
+    "km": "ត្រប់",
+    "en": "Thai eggplant"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-banana-blossom",
+   "name": {
+    "km": "ត្រយូងចេក",
+    "en": "Banana blossom"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-galangal",
+   "name": {
+    "km": "រំដេង",
+    "en": "Galangal"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-kaffir-lime-leaves",
+   "name": {
+    "km": "ស្លឹកក្រូចសើច",
+    "en": "Kaffir lime leaves"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-culantro",
+   "name": {
+    "km": "ជីរណា",
+    "en": "Culantro"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-winter-melon",
+   "name": {
+    "km": "ត្រឡាច",
+    "en": "Winter melon"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-glass-noodles",
+   "name": {
+    "km": "មីសួ",
+    "en": "Glass noodles"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-coriander-root",
+   "name": {
+    "km": "ឫសជីវ៉ាន់ស៊ុយ",
+    "en": "Coriander root"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-rice",
+   "name": {
+    "km": "អង្ករ",
+    "en": "Rice (uncooked)"
+   },
+   "aliases": [
+    "Rice"
+   ]
+  },
+  {
+   "id": "ing-pickled-lime",
+   "name": {
+    "km": "ក្រូចឆ្មាប្រៃ",
+    "en": "Pickled lime"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-bitter-melon",
+   "name": {
+    "km": "ម្រះ",
+    "en": "Bitter melon"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-dried-wood-ear-mushroom",
+   "name": {
+    "km": "ផ្សិតត្រចៀកកណ្ដុរ",
+    "en": "Dried wood ear mushroom"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-chinese-herbal-soup-pack",
+   "name": {
+    "km": "គ្រឿងថ្នាំចិន",
+    "en": "Chinese herbal soup pack"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-dried-shiitake-mushrooms",
+   "name": {
+    "km": "ផ្សិតក្រៀម",
+    "en": "Dried shiitake mushrooms"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-daikon-radish",
+   "name": {
+    "km": "ឆៃថាវ",
+    "en": "Daikon radish"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-rock-sugar",
+   "name": {
+    "km": "ស្ករក្រាម",
+    "en": "Rock sugar"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-paprika",
+   "name": {
+    "km": "ម្សៅម្ទេសក្រហម",
+    "en": "Paprika"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-cajun-seasoning",
+   "name": {
+    "km": "គ្រឿងទេស Cajun",
+    "en": "Cajun seasoning"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-pork-ribs",
+   "name": {
+    "km": "ឆ្អឹងជំនីរជ្រូក",
+    "en": "Pork ribs"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-pickled-mustard-greens",
+   "name": {
+    "km": "ជ្រក់ស្ពៃ",
+    "en": "Pickled mustard greens"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-beef-ribs",
+   "name": {
+    "km": "ឆ្អឹងជំនីរគោ",
+    "en": "Beef ribs"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-beef",
+   "name": {
+    "km": "សាច់គោ",
+    "en": "Beef"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-lettuce",
+   "name": {
+    "km": "សាឡាត់",
+    "en": "Lettuce"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-fermented-soybeans",
+   "name": {
+    "km": "សៀង",
+    "en": "Fermented soybeans"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-kroeung",
+   "name": {
+    "km": "គ្រឿងបុក",
+    "en": "Kroeung (lemongrass paste)"
+   },
+   "aliases": [
+    "Kroeung"
+   ]
+  },
+  {
+   "id": "ing-dark-soy-sauce",
+   "name": {
+    "km": "ទឹកស៊ីអ៊ីវខាប់",
+    "en": "Dark soy sauce"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-winged-bean",
+   "name": {
+    "km": "ពពាយជ្រុង",
+    "en": "Winged bean"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-sesbania-flower",
+   "name": {
+    "km": "ផ្កាស្នោ",
+    "en": "Sesbania flower"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-rice-field-crab",
+   "name": {
+    "km": "ក្ដាមស្រែ",
+    "en": "Rice field crab"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-ivy-gourd-leaves",
+   "name": {
+    "km": "ស្លឹកបាស",
+    "en": "Ivy gourd leaves"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-dry-rice-noodles",
+   "name": {
+    "km": "គុយទាវស្ងួត",
+    "en": "Dry rice noodles"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-bean-sprouts",
+   "name": {
+    "km": "សណ្ដែកបណ្ដុះ",
+    "en": "Bean sprouts"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-pork-bones",
+   "name": {
+    "km": "ឆ្អឹងជ្រូក",
+    "en": "Pork bones"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-lime",
+   "name": {
+    "km": "ក្រូចឆ្មា",
+    "en": "Lime"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-chocolate",
+   "name": {
+    "km": "សូកូឡាដុំ",
+    "en": "Chocolate (bar)"
+   },
+   "aliases": [
+    "Chocolate"
+   ]
+  },
+  {
+   "id": "ing-whipping-cream",
+   "name": {
+    "km": "ក្រែមស្រស់",
+    "en": "Whipping cream"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-unsalted-butter",
+   "name": {
+    "km": "ប៊ឺសាប",
+    "en": "Unsalted butter"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-glutinous-rice-flour",
+   "name": {
+    "km": "ម្សៅដំណើប",
+    "en": "Glutinous rice flour"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-cocoa-powder",
+   "name": {
+    "km": "ម្សៅកាកាវ",
+    "en": "Cocoa powder"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-white-fish",
+   "name": {
+    "km": "ត្រីសាច់ស",
+    "en": "White fish"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-yellow-kroeung",
+   "name": {
+    "km": "គ្រឿងអាម៉ុក",
+    "en": "Yellow kroeung"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-noni-leaves",
+   "name": {
+    "km": "ស្លឹកញរ",
+    "en": "Noni leaves"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-fresh-rice-noodles",
+   "name": {
+    "km": "នំបញ្ចុក",
+    "en": "Fresh rice noodles (num banhchok)"
+   },
+   "aliases": [
+    "Fresh rice noodles"
+   ]
+  },
+  {
+   "id": "ing-green-kroeung",
+   "name": {
+    "km": "គ្រឿងសម្លប្រហើរ",
+    "en": "Green kroeung"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-green-papaya",
+   "name": {
+    "km": "ល្ហុងខ្ចី",
+    "en": "Green papaya"
+   },
+   "aliases": []
+  },
+  {
+   "id": "ing-pumpkin",
+   "name": {
+    "km": "ល្ពៅ",
+    "en": "Pumpkin"
+   },
+   "aliases": []
+  }
+ ]
+}

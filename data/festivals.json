@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "collection": "festivals",
+  "datasetVersion": "1.0.0",
+  "generated": "2026-12-22"
+ },
+ "items": [
+  {
+   "id": "fest-khmer-new-year",
+   "slug": "khmer-new-year",
+   "name": {
+    "km": "បុណ្យចូលឆ្នាំខ្មែរ",
+    "en": "Khmer New Year (Choul Chnam Thmey)"
+   },
+   "description": {
+    "km": "បុណ្យចូលឆ្នាំប្រពៃណីខ្មែរ ជាពេលដែលគ្រួសារជួបជុំគ្នារៀបចំម្ហូបពិសេស និងបង្អែម។ ក្រៅពីក្រឡាន និងនំអន្សម គ្រួសារខ្មែរក៏និយមធ្វើខសាច់ជ្រូក សម្លកកូរ នំបញ្ចុក និងចេកអាំងខ្ទិះដូងសម្រាប់សែន និងទទួលភ្ញៀវដែរ។",
+    "en": "The traditional Cambodian New Year, when families gather to prepare celebratory feasts. Alongside kralan and num ansom rice cakes, households commonly cook caramelized pork and eggs, samlor korko, num banhchok, and grilled pressed bananas."
+   },
+   "relatedDishIds": [
+    "dish-caramelized-pork-and-eggs",
+    "dish-samlor-korko",
+    "dish-num-banhchok",
+    "dish-grilled-pressed-bananas"
+   ],
+   "sourceIds": [
+    "src-wp-cambodian-new-year",
+    "src-wp-num-ansom",
+    "src-wp-sticky-rice-in-bamboo",
+    "src-wp-num-kom"
+   ]
+  },
+  {
+   "id": "fest-pchum-ben",
+   "slug": "pchum-ben",
+   "name": {
+    "km": "បុណ្យភ្ជុំបិណ្ឌ",
+    "en": "Pchum Ben (Ancestors’ Day)"
+   },
+   "description": {
+    "km": "បុណ្យព្រះពុទ្ធសាសនាសម្រាប់ឧទ្ទិសកុសលដល់បុព្វការីជន។ ប្រជាពលរដ្ឋធ្វើម្ហូបប្រគេនព្រះសង្ឃដូចជា ខសាច់ជ្រូក អាម៉ុកត្រី សម្លកកូរ និងចេកអាំងខ្ទិះដូង រួមទាំងនំអន្សម និងនំគមតាមប្រពៃណីវត្តអារាម។",
+    "en": "A 15-day Buddhist festival honouring ancestors. Families prepare comforting dishes for monks at temples—including caramelized pork and eggs, fish amok, samlor korko, and coconut-banana sweets—alongside sticky rice cakes (num ansom and num kom)."
+   },
+   "relatedDishIds": [
+    "dish-caramelized-pork-and-eggs",
+    "dish-fish-amok",
+    "dish-samlor-korko",
+    "dish-grilled-pressed-bananas"
+   ],
+   "sourceIds": [
+    "src-wp-pchum-ben",
+    "src-wp-num-ansom",
+    "src-wp-num-kom"
+   ]
+  },
+  {
+   "id": "fest-bon-om-touk",
+   "slug": "bon-om-touk",
+   "name": {
+    "km": "បុណ្យអុំទូក បណ្ដែតប្រទីប សំពះព្រះខែ និងអកអំបុក",
+    "en": "Water Festival (Bon Om Touk) and Ak Ambok"
+   },
+   "description": {
+    "km": "បុណ្យអុំទូក បណ្ដែតប្រទីប សំពះព្រះខែ និងអកអំបុក ប្រារព្ធនៅរដូវទឹកស្រក និងច្រូតកាត់។ ក្រៅពីអំបុកជាមួយទឹកដូង និងចេក គ្រួសារជួបជុំបរិភោគចេកអាំងខ្ទិះដូង ត្រីងៀតចៀនជាមួយឪឡឹក បង្គាឆាទឹកអំពិលទុំ និងនំបញ្ចុក។",
+    "en": "Cambodia’s three-day Water and Moon Festival at harvest season. Alongside pounded flattened rice (ak ambok) with banana and coconut, festive gatherings feature grilled pressed bananas, dried fish with watermelon, tamarind shrimp, and num banhchok."
+   },
+   "relatedDishIds": [
+    "dish-grilled-pressed-bananas",
+    "dish-dried-fish-watermelon",
+    "dish-tamarind-shrimp",
+    "dish-num-banhchok"
+   ],
+   "sourceIds": [
+    "src-wp-bon-om-touk"
+   ]
+  },
+  {
+   "id": "fest-khmer-wedding",
+   "slug": "khmer-wedding",
+   "name": {
+    "km": "ពិធីរៀបការខ្មែរ",
+    "en": "Traditional Khmer wedding"
+   },
+   "description": {
+    "km": "ពិធីរៀបការខ្មែរប្រពៃណីរួមមាននំអន្សម និងនំគមជាតំណាងការគោរពមាតាបិតា និងម្ហូបជប់លៀងដូចជា នំបញ្ចុកសម្លខ្មែរ អាម៉ុកត្រី ស្ងោរត្រឡាចញាត់សាច់ជ្រូក និងខសាច់ជ្រូក។",
+    "en": "Traditional Khmer weddings pair sticky rice cakes (num ansom and num kom) symbolising respect for parents with festive banquet dishes including num banhchok, fish amok, stuffed winter melon soup, and caramelized pork and eggs."
+   },
+   "relatedDishIds": [
+    "dish-num-banhchok",
+    "dish-fish-amok",
+    "dish-stuffed-winter-melon-soup",
+    "dish-caramelized-pork-and-eggs"
+   ],
+   "sourceIds": [
+    "src-wp-num-ansom",
+    "src-wp-num-kom",
+    "src-wp-cambodian-cuisine"
+   ]
+  }
+ ]
+}

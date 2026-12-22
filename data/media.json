@@ -1,0 +1,698 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "collection": "media"
+ },
+ "items": [
+  {
+   "id": "media-smashed-cucumber-salad",
+   "path": "assets/dishes/smashed-cucumber-salad.webp",
+   "alt": {
+    "km": "ញាំត្រសក់បុកខ្ទឹមស",
+    "en": "Smashed cucumber salad"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-soft-scrambled-eggs",
+   "path": "assets/dishes/soft-scrambled-eggs.webp",
+   "alt": {
+    "km": "ពងមាន់ឆាទន់ៗ",
+    "en": "Soft scrambled eggs"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-tuna-mayo-rice-bowl",
+   "path": "assets/dishes/tuna-mayo-rice-bowl.webp",
+   "alt": {
+    "km": "បាយត្រីធូណាម៉ាយ៉ូ",
+    "en": "Tuna mayo rice bowl"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-acacia-leaf-omelette",
+   "path": "assets/dishes/acacia-leaf-omelette.webp",
+   "alt": {
+    "km": "ពងចៀនស្អំ",
+    "en": "Acacia leaf omelette"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-banana-oat-pancakes",
+   "path": "assets/dishes/banana-oat-pancakes.webp",
+   "alt": {
+    "km": "នំផេនខេកអូតចេក",
+    "en": "Banana oat pancakes"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-corn-cheese-toast",
+   "path": "assets/dishes/corn-cheese-toast.webp",
+   "alt": {
+    "km": "នំប៉័ងអាំងពោតឈីស",
+    "en": "Corn cheese toast"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-creamy-cucumber-salad",
+   "path": "assets/dishes/creamy-cucumber-salad.webp",
+   "alt": {
+    "km": "សាឡាដត្រសក់ទឹកជ្រលក់គ្រីម",
+    "en": "Creamy cucumber salad"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-crispy-duck-egg",
+   "path": "assets/dishes/crispy-duck-egg.webp",
+   "alt": {
+    "km": "ពងទាចៀនស្រួយ",
+    "en": "Crispy fried duck egg"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-french-toast",
+   "path": "assets/dishes/french-toast.webp",
+   "alt": {
+    "km": "នំប៉័ងចៀនពងមាន់ទឹកដោះគោ",
+    "en": "French toast with berries"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-fried-eggs-chili-fish-sauce",
+   "path": "assets/dishes/fried-eggs-chili-fish-sauce.webp",
+   "alt": {
+    "km": "ពងមាន់ចៀនជាមួយទឹកត្រីម្ទេស",
+    "en": "Crispy fried eggs with chili fish sauce"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-fried-noodles",
+   "path": "assets/dishes/fried-noodles.webp",
+   "alt": {
+    "km": "មីឆា",
+    "en": "Fried noodles with egg and greens"
+   },
+   "width": 1199,
+   "height": 896
+  },
+  {
+   "id": "media-hand-torn-cabbage-stir-fry",
+   "path": "assets/dishes/hand-torn-cabbage-stir-fry.webp",
+   "alt": {
+    "km": "ស្ពៃក្តោបឆាបែបចិន",
+    "en": "Hand-torn cabbage stir-fry"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-pancakes",
+   "path": "assets/dishes/pancakes.webp",
+   "alt": {
+    "km": "នំផេនខេក",
+    "en": "Pancakes"
+   },
+   "width": 1158,
+   "height": 864
+  },
+  {
+   "id": "media-pig-ear-salad",
+   "path": "assets/dishes/pig-ear-salad.webp",
+   "alt": {
+    "km": "ញាំត្រចៀកជ្រូក",
+    "en": "Spicy pig ear salad"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-pork-omelette",
+   "path": "assets/dishes/pork-omelette.webp",
+   "alt": {
+    "km": "ពងមាន់ចៀនសាច់ជ្រូក",
+    "en": "Pork omelette"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-quick-tortilla-pizza",
+   "path": "assets/dishes/quick-tortilla-pizza.webp",
+   "alt": {
+    "km": "ភីហ្សានំបុ័ងបន្ទះរហ័ស",
+    "en": "Quick tortilla pizza"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-spiral-cucumber-salad",
+   "path": "assets/dishes/spiral-cucumber-salad.webp",
+   "alt": {
+    "km": "ត្រសក់ក្រឡុកគ្រឿងហឹរ",
+    "en": "Spicy spiral cucumber salad"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-stir-fried-morning-glory",
+   "path": "assets/dishes/stir-fried-morning-glory.webp",
+   "alt": {
+    "km": "ឆាត្រកួន",
+    "en": "Stir-fried morning glory"
+   },
+   "width": 1448,
+   "height": 1086
+  },
+  {
+   "id": "media-tomato-egg-stir-fry",
+   "path": "assets/dishes/tomato-egg-stir-fry.webp",
+   "alt": {
+    "km": "ពងមាន់ឆាប៉េងប៉ោះ",
+    "en": "Tomato and egg stir-fry"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-cabbage-pork-belly-stir-fry",
+   "path": "assets/dishes/cabbage-pork-belly-stir-fry.webp",
+   "alt": {
+    "km": "ឆាស្ពៃក្តោបសាច់ជ្រូកបីជាន់",
+    "en": "Stir-fried cabbage with pork belly"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-green-mango-salad",
+   "path": "assets/dishes/green-mango-salad.webp",
+   "alt": {
+    "km": "ញាំស្វាយត្រីឆ្អើរ",
+    "en": "Green mango salad with smoked fish"
+   },
+   "width": 1199,
+   "height": 896
+  },
+  {
+   "id": "media-luffa-egg-stir-fry",
+   "path": "assets/dishes/luffa-egg-stir-fry.webp",
+   "alt": {
+    "km": "ឆាននោងជាមួយពងមាន់",
+    "en": "Stir-fried luffa with eggs"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-onion-omelette",
+   "path": "assets/dishes/onion-omelette.webp",
+   "alt": {
+    "km": "ពងមាន់ចៀនខ្ទឹមបារាំង",
+    "en": "Pan-fried onion omelette"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-pork-green-bean-stir-fry",
+   "path": "assets/dishes/pork-green-bean-stir-fry.webp",
+   "alt": {
+    "km": "ឆាសាច់ជ្រូកសណ្តែកបារាំង",
+    "en": "Stir-fried pork with green beans"
+   },
+   "width": 1158,
+   "height": 864
+  },
+  {
+   "id": "media-pork-larb",
+   "path": "assets/dishes/pork-larb.webp",
+   "alt": {
+    "km": "ឡាបសាច់ជ្រូក",
+    "en": "Pork larb (larb moo)"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-pounded-long-bean-salad",
+   "path": "assets/dishes/pounded-long-bean-salad.webp",
+   "alt": {
+    "km": "បុកសណ្តែកគួរ",
+    "en": "Pounded long bean salad"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-soft-boiled-eggs-fish-sauce",
+   "path": "assets/dishes/soft-boiled-eggs-fish-sauce.webp",
+   "alt": {
+    "km": "ពងស្ងោរទឹកត្រីជូរអែម",
+    "en": "Soft-boiled eggs with sweet and sour chili fish sauce"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-soy-marinated-jammy-eggs",
+   "path": "assets/dishes/soy-marinated-jammy-eggs.webp",
+   "alt": {
+    "km": "ពងមាន់ត្រាំទឹកស៊ីអ៊ីវជ័រភ្នៅ",
+    "en": "Soy-marinated jammy eggs (mayak eggs)"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-stir-fried-blood-curd",
+   "path": "assets/dishes/stir-fried-blood-curd.webp",
+   "alt": {
+    "km": "ឆាឈាមជ្រូក ឬឈាមទា",
+    "en": "Stir-fried blood curd with chives and chili"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-sweet-sour-fried-eggs",
+   "path": "assets/dishes/sweet-sour-fried-eggs.webp",
+   "alt": {
+    "km": "ពងមាន់ចៀនទឹកជ្រលក់ជូរអែម",
+    "en": "Sweet and sour fried eggs"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-cabbage-pork-ball-soup",
+   "path": "assets/dishes/cabbage-pork-ball-soup.webp",
+   "alt": {
+    "km": "ស្ងោរស្ពៃបូកគោប្រហិតសាច់ជ្រូក",
+    "en": "Cabbage soup with pork balls"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-dried-fish-watermelon",
+   "path": "assets/dishes/dried-fish-watermelon.webp",
+   "alt": {
+    "km": "ត្រីងៀតចៀនជាមួយឪឡឹក",
+    "en": "Fried dried fish with watermelon"
+   },
+   "width": 1158,
+   "height": 864
+  },
+  {
+   "id": "media-egg-mayo-sandwich",
+   "path": "assets/dishes/egg-mayo-sandwich.webp",
+   "alt": {
+    "km": "នំប៉័ងសាំងវិចស្នូលពងមាន់ម៉ាយ៉ូណេស",
+    "en": "Egg mayo sandwich"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-fried-rice",
+   "path": "assets/dishes/fried-rice.webp",
+   "alt": {
+    "km": "បាយឆា",
+    "en": "Fried rice"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-ginger-chicken",
+   "path": "assets/dishes/ginger-chicken.webp",
+   "alt": {
+    "km": "ឆាខ្ញីសាច់មាន់",
+    "en": "Stir-fried ginger chicken"
+   },
+   "width": 1199,
+   "height": 896
+  },
+  {
+   "id": "media-pork-and-rice",
+   "path": "assets/dishes/pork-and-rice.webp",
+   "alt": {
+    "km": "បាយសាច់ជ្រូក",
+    "en": "Pork and rice"
+   },
+   "width": 1200,
+   "height": 895
+  },
+  {
+   "id": "media-pork-mixed-vegetable-stir-fry",
+   "path": "assets/dishes/pork-mixed-vegetable-stir-fry.webp",
+   "alt": {
+    "km": "ឆាសាច់ជ្រូកបន្លែគ្រប់មុខ",
+    "en": "Stir-fried pork with mixed vegetables"
+   },
+   "width": 1158,
+   "height": 864
+  },
+  {
+   "id": "media-seaweed-egg-tofu-soup",
+   "path": "assets/dishes/seaweed-egg-tofu-soup.webp",
+   "alt": {
+    "km": "សម្លជីឆាយ",
+    "en": "Seaweed soup with egg tofu and pork balls"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-sour-water-lily-fish-soup",
+   "path": "assets/dishes/sour-water-lily-fish-soup.webp",
+   "alt": {
+    "km": "សម្លម្ជូរព្រលិតកូនត្រី",
+    "en": "Sour water lily soup with small fish"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-tamarind-shrimp",
+   "path": "assets/dishes/tamarind-shrimp.webp",
+   "alt": {
+    "km": "បង្គាឆាទឹកអំពិលទុំ",
+    "en": "Shrimp in ripe tamarind sauce"
+   },
+   "width": 1158,
+   "height": 864
+  },
+  {
+   "id": "media-grilled-pressed-bananas",
+   "path": "assets/dishes/grilled-pressed-bananas.webp",
+   "alt": {
+    "km": "ចេកអាំងខ្ទិះដូង",
+    "en": "Grilled pressed bananas with coconut sauce"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-sour-fish-soup",
+   "path": "assets/dishes/sour-fish-soup.webp",
+   "alt": {
+    "km": "សម្លម្ជូរត្រី",
+    "en": "Sour fish soup"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-pounded-grilled-eggplant",
+   "path": "assets/dishes/pounded-grilled-eggplant.webp",
+   "alt": {
+    "km": "បុកត្រប់ដុត",
+    "en": "Pounded grilled eggplant"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-chicken-banana-blossom-sour-soup",
+   "path": "assets/dishes/chicken-banana-blossom-sour-soup.webp",
+   "alt": {
+    "km": "ស្ងោរជ្រក់សាច់មាន់ត្រយូងចេក",
+    "en": "Sour chicken soup with banana blossom"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-stuffed-winter-melon-soup",
+   "path": "assets/dishes/stuffed-winter-melon-soup.webp",
+   "alt": {
+    "km": "ស្ងោរត្រឡាចញាត់សាច់ជ្រូក",
+    "en": "Stuffed winter melon soup"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-chicken-rice-porridge",
+   "path": "assets/dishes/chicken-rice-porridge.webp",
+   "alt": {
+    "km": "បបរមាន់",
+    "en": "Chicken rice porridge"
+   },
+   "width": 1199,
+   "height": 896
+  },
+  {
+   "id": "media-samlor-ngam-nguv",
+   "path": "assets/dishes/samlor-ngam-nguv.webp",
+   "alt": {
+    "km": "សម្លងាំងូវ",
+    "en": "Chicken soup with pickled lime"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-stuffed-bitter-melon-soup",
+   "path": "assets/dishes/stuffed-bitter-melon-soup.webp",
+   "alt": {
+    "km": "ស្ងោរម្រះញាត់សាច់ជ្រូក",
+    "en": "Stuffed bitter melon soup"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-chinese-herbal-chicken-soup",
+   "path": "assets/dishes/chinese-herbal-chicken-soup.webp",
+   "alt": {
+    "km": "ស្ងោរមាន់ថ្នាំចិន",
+    "en": "Chinese herbal chicken soup"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-butter-roasted-onions",
+   "path": "assets/dishes/butter-roasted-onions.webp",
+   "alt": {
+    "km": "ខ្ទឹមបារាំងដុតប៊ឺ",
+    "en": "Onion boil"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-pork-rib-pickled-greens-soup",
+   "path": "assets/dishes/pork-rib-pickled-greens-soup.webp",
+   "alt": {
+    "km": "ស្ងោរជ្រក់ស្ពៃឆ្អឹងជំនីរជ្រូក",
+    "en": "Pork rib soup with pickled mustard greens"
+   },
+   "width": 1158,
+   "height": 864
+  },
+  {
+   "id": "media-beef-rib-daikon-soup",
+   "path": "assets/dishes/beef-rib-daikon-soup.webp",
+   "alt": {
+    "km": "ស្ងោរឆ្អឹងជំនីរគោជាមួយឆៃថាវ",
+    "en": "Beef rib and daikon soup"
+   },
+   "width": 1158,
+   "height": 864
+  },
+  {
+   "id": "media-beef-lok-lak",
+   "path": "assets/dishes/beef-lok-lak.webp",
+   "alt": {
+    "km": "ឡុកឡាក់សាច់គោ",
+    "en": "Beef lok lak"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-steamed-egg",
+   "path": "assets/dishes/steamed-egg.webp",
+   "alt": {
+    "km": "ពងមាន់ចំហុយ",
+    "en": "Silky steamed egg"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-fried-fish-ginger-soybeans",
+   "path": "assets/dishes/fried-fish-ginger-soybeans.webp",
+   "alt": {
+    "km": "ត្រីចៀនចួន",
+    "en": "Fried fish with ginger and fermented soybeans"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-pork-long-bean-kroeung",
+   "path": "assets/dishes/pork-long-bean-kroeung.webp",
+   "alt": {
+    "km": "ឆាគ្រឿងសាច់ជ្រូកជាមួយសណ្តែកគួរ",
+    "en": "Stir-fried pork and long beans with kroeung"
+   },
+   "width": 1158,
+   "height": 864
+  },
+  {
+   "id": "media-prahok-ktis",
+   "path": "assets/dishes/prahok-ktis.webp",
+   "alt": {
+    "km": "ប្រហុកខ្ទិះ",
+    "en": "Prahok ktis"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-sweet-salty-pork-ribs",
+   "path": "assets/dishes/sweet-salty-pork-ribs.webp",
+   "alt": {
+    "km": "ឆ្អឹងជំនីរចៀនប្រៃអែម",
+    "en": "Sweet and salty fried pork ribs"
+   },
+   "width": 1158,
+   "height": 864
+  },
+  {
+   "id": "media-teuk-kroeung",
+   "path": "assets/dishes/teuk-kroeung.webp",
+   "alt": {
+    "km": "ទឹកគ្រឿង",
+    "en": "Teuk kroeung (fish and prahok dip)"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-kroeung-duck-eggs",
+   "path": "assets/dishes/kroeung-duck-eggs.webp",
+   "alt": {
+    "km": "ឆាគ្រឿងពងទា",
+    "en": "Duck eggs stir-fried with kroeung"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-creme-caramel",
+   "path": "assets/dishes/creme-caramel.webp",
+   "alt": {
+    "km": "នំការ៉ាមែល",
+    "en": "Crème caramel"
+   },
+   "width": 1158,
+   "height": 864
+  },
+  {
+   "id": "media-pork-rib-kroeung",
+   "path": "assets/dishes/pork-rib-kroeung.webp",
+   "alt": {
+    "km": "ឆាគ្រឿងឆ្អឹងជំនីជ្រូក",
+    "en": "Pork ribs stir-fried with kroeung"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-crab-winter-melon-soup",
+   "path": "assets/dishes/crab-winter-melon-soup.webp",
+   "alt": {
+    "km": "សម្លប្រហើរក្តាម",
+    "en": "Field crab soup with winter melon"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-kuy-teav",
+   "path": "assets/dishes/kuy-teav.webp",
+   "alt": {
+    "km": "គុយទាវ",
+    "en": "Kuy teav (noodle soup)"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-caramelized-pork-and-eggs",
+   "path": "assets/dishes/caramelized-pork-and-eggs.webp",
+   "alt": {
+    "km": "ខសាច់ជ្រូក",
+    "en": "Caramelized pork and eggs"
+   },
+   "width": 1199,
+   "height": 896
+  },
+  {
+   "id": "media-chocolate-mochi",
+   "path": "assets/dishes/chocolate-mochi.webp",
+   "alt": {
+    "km": "នំម៉ូជីសូកូឡា",
+    "en": "Chocolate mochi"
+   },
+   "width": 1152,
+   "height": 864
+  },
+  {
+   "id": "media-fish-amok",
+   "path": "assets/dishes/fish-amok.webp",
+   "alt": {
+    "km": "អាម៉ុកត្រី",
+    "en": "Fish amok"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-num-banhchok",
+   "path": "assets/dishes/num-banhchok.webp",
+   "alt": {
+    "km": "នំបញ្ចុកសម្លខ្មែរ",
+    "en": "Num banhchok with green curry"
+   },
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "id": "media-samlor-korko",
+   "path": "assets/dishes/samlor-korko.webp",
+   "alt": {
+    "km": "សម្លកកូរ",
+    "en": "Samlor korko"
+   },
+   "width": 1200,
+   "height": 896
+  }
+ ]
+}

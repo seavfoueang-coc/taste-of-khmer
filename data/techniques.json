@@ -1,0 +1,409 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "verified": false,
+  "production": true,
+  "profile": "educational",
+  "collection": "techniques",
+  "datasetVersion": "0.4.10",
+  "generated": "2026-12-11",
+  "release": {
+   "version": "0.4.10",
+   "tag": "v0.4.0",
+   "status": "approved",
+   "approvedUse": "Non-commercial educational website (CADT student project). CC BY-NC recipes are included, so the site must remain non-commercial in fact (no ads, sales, sponsorship or paid access).",
+   "scope": "publishable-records-only",
+   "licensePolicy": "fail-closed",
+   "contentVerification": "unreviewed",
+   "humanReviewedTranslations": 0,
+   "kitchenTestedRecipes": 0
+  },
+  "note": "Educational / non-commercial profile, approved for the project website. Includes CC BY-NC recipes. Publishable records only. Content is source-cited but not human-reviewed or kitchen-tested. verified=false describes CONTENT verification (no human translation review or kitchen test yet), not release approval; use release.status for the profile gate. Per-record status: record-status.json."
+ },
+ "items": [
+  {
+   "id": "tech-boil",
+   "slug": "boil",
+   "name": {
+    "km": "ការស្ងោរ",
+    "en": "Boiling"
+   },
+   "description": {
+    "en": "Cooking in boiling water or broth."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-simmer",
+   "slug": "simmer",
+   "name": {
+    "km": "ការរំងាស់ភ្លើងតិចៗ",
+    "en": "Simmering"
+   },
+   "description": {
+    "en": "Cooking gently just below the boil."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-stir-fry",
+   "slug": "stir-fry",
+   "name": {
+    "km": "ការឆា",
+    "en": "Stir-frying (cha)"
+   },
+   "description": {
+    "en": "Fast cooking in a hot wok with a little oil; the Khmer term cha is borrowed from Chinese."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-deep-fry",
+   "slug": "deep-fry",
+   "name": {
+    "km": "ការបំពង",
+    "en": "Deep-frying"
+   },
+   "description": {
+    "en": "Cooking submerged in hot oil."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-pan-fry",
+   "slug": "pan-fry",
+   "name": {
+    "km": "ការចៀន",
+    "en": "Pan-frying"
+   },
+   "description": {
+    "en": "Cooking in a shallow layer of oil."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-grill",
+   "slug": "grill",
+   "name": {
+    "km": "ការអាំង",
+    "en": "Grilling over charcoal"
+   },
+   "description": {
+    "en": "Cooking over glowing charcoal or wood embers."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-char-roast",
+   "slug": "char-roast",
+   "name": {
+    "km": "ការដុត",
+    "en": "Charring in embers"
+   },
+   "description": {
+    "en": "Cooking directly in or over embers until the skin chars, e.g. eggplant."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-steam",
+   "slug": "steam",
+   "name": {
+    "km": "ការចំហុយ",
+    "en": "Steaming"
+   },
+   "description": {
+    "en": "Cooking with steam above boiling water."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-braise-kho",
+   "slug": "braise-kho",
+   "name": {
+    "km": "ការខ",
+    "en": "Braising in caramel or soy (kho)"
+   },
+   "description": {
+    "en": "Slow simmering with caramelised sugar, fish sauce or soy sauce until glossy."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-caramelise",
+   "slug": "caramelise",
+   "name": {
+    "km": "ការដាំស្ករឲ្យឡើងពណ៌",
+    "en": "Caramelising sugar"
+   },
+   "description": {
+    "en": "Melting sugar until golden brown before adding other ingredients."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-pound",
+   "slug": "pound",
+   "name": {
+    "km": "ការបុក",
+    "en": "Pounding in a mortar"
+   },
+   "description": {
+    "en": "Crushing ingredients with mortar and pestle, e.g. for kroeung or bok salads."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-mince",
+   "slug": "mince",
+   "name": {
+    "km": "ការចិញ្ច្រាំ",
+    "en": "Mincing / chopping fine"
+   },
+   "description": {
+    "en": "Chopping meat or aromatics very finely with a knife or cleaver."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-ferment",
+   "slug": "ferment",
+   "name": {
+    "km": "ការធ្វើឲ្យផ្អាប់",
+    "en": "Fermenting"
+   },
+   "description": {
+    "en": "Salting and storing fish, rice or vegetables so that microbial fermentation develops flavour."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-salt-cure",
+   "slug": "salt-cure",
+   "name": {
+    "km": "ការប្រឡាក់អំបិល",
+    "en": "Salt-curing"
+   },
+   "description": {
+    "en": "Preserving fish or meat with salt."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-sun-dry",
+   "slug": "sun-dry",
+   "name": {
+    "km": "ការហាលថ្ងៃ",
+    "en": "Sun-drying"
+   },
+   "description": {
+    "en": "Drying food in the sun for preservation."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-smoke-dry",
+   "slug": "smoke-dry",
+   "name": {
+    "km": "ការឆ្អើរ",
+    "en": "Smoke-drying"
+   },
+   "description": {
+    "en": "Drying fish over smoke and low heat (trey chha-eur)."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-pickle",
+   "slug": "pickle",
+   "name": {
+    "km": "ការជ្រក់",
+    "en": "Pickling (chrouk)"
+   },
+   "description": {
+    "en": "Preserving vegetables or fruit in brine."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-acid-cure",
+   "slug": "acid-cure",
+   "name": {
+    "km": "ការភ្លា",
+    "en": "Lime-curing (pleah)"
+   },
+   "description": {
+    "en": "Firming raw meat or fish with lime juice, as in pleah salads. Requires food-safety review."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-marinate",
+   "slug": "marinate",
+   "name": {
+    "km": "ការប្រឡាក់",
+    "en": "Marinating"
+   },
+   "description": {
+    "en": "Coating meat or fish in seasonings before cooking."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-dry-roast",
+   "slug": "dry-roast",
+   "name": {
+    "km": "ការលីង",
+    "en": "Dry-roasting / toasting"
+   },
+   "description": {
+    "en": "Toasting rice, sesame or peanuts in a dry pan."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-grind-roasted-rice",
+   "slug": "grind-roasted-rice",
+   "name": {
+    "km": "ការបុកអង្ករលីង",
+    "en": "Grinding roasted rice"
+   },
+   "description": {
+    "en": "Pounding dry-roasted rice into a coarse powder used to thicken soups."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-banana-leaf-wrap",
+   "slug": "banana-leaf-wrap",
+   "name": {
+    "km": "ការខ្ចប់ស្លឹកចេក",
+    "en": "Wrapping in banana leaf"
+   },
+   "description": {
+    "en": "Wrapping food in banana leaves before steaming or grilling."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-bamboo-roast",
+   "slug": "bamboo-roast",
+   "name": {
+    "km": "ការដុតក្នុងបំពង់ឫស្សី",
+    "en": "Roasting in bamboo"
+   },
+   "description": {
+    "en": "Cooking a filling inside bamboo tubes over a fire, as for kralan."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-stuff",
+   "slug": "stuff",
+   "name": {
+    "km": "ការញាត់",
+    "en": "Stuffing"
+   },
+   "description": {
+    "en": "Filling vegetables, squid or other foods with a mixture."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-coconut-milk-extraction",
+   "slug": "coconut-milk-extraction",
+   "name": {
+    "km": "ការច្របាច់ខ្ទិះដូង",
+    "en": "Extracting coconut milk"
+   },
+   "description": {
+    "en": "Squeezing grated coconut with water to make coconut cream and milk."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-stir-continuously",
+   "slug": "stir-continuously",
+   "name": {
+    "km": "ការកូរ",
+    "en": "Stirring (korko)"
+   },
+   "description": {
+    "en": "Continuous stirring while cooking, which gives samlor korko its name."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-toss-salad",
+   "slug": "toss-salad",
+   "name": {
+    "km": "ការញាំ",
+    "en": "Tossing / dressing a salad (nhoam)"
+   },
+   "description": {
+    "en": "Mixing raw or blanched ingredients with a dressing."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-noodle-extrusion",
+   "slug": "noodle-extrusion",
+   "name": {
+    "km": "ការច្របាច់នំបញ្ចុក",
+    "en": "Extruding fresh rice noodles"
+   },
+   "description": {
+    "en": "Pressing fermented rice dough through a mould into boiling water."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-sprout",
+   "slug": "sprout",
+   "name": {
+    "km": "ការបណ្ដុះសណ្ដែក",
+    "en": "Sprouting beans"
+   },
+   "description": {
+    "en": "Germinating mung beans to make bean sprouts."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-blanch",
+   "slug": "blanch",
+   "name": {
+    "km": "ការស្រុះទឹកក្ដៅ",
+    "en": "Blanching"
+   },
+   "description": {
+    "en": "Briefly cooking vegetables in boiling water."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-mould-bake",
+   "slug": "mould-bake",
+   "name": {
+    "km": "ការដុតនំក្នុងពុម្ព",
+    "en": "Baking in a waffle mould"
+   },
+   "description": {
+    "en": "Cooking batter in a hinged iron mould over a fire."
+   },
+   "sourceIds": []
+  },
+  {
+   "id": "tech-blend",
+   "slug": "blend",
+   "name": {
+    "km": "ការក្រឡុក",
+    "en": "Blending"
+   },
+   "description": {
+    "en": "Blending fruit and liquids, e.g. for smoothies (tuk krolok)."
+   },
+   "sourceIds": []
+  }
+ ]
+}

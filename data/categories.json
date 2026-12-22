@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "collection": "categories",
+  "levels": [
+   {
+    "key": "easy",
+    "en": "Easy",
+    "km": "ងាយ",
+    "count": 52
+   },
+   {
+    "key": "medium",
+    "en": "Medium",
+    "km": "មធ្យម",
+    "count": 13
+   },
+   {
+    "key": "hard",
+    "en": "Hard",
+    "km": "ពិបាក",
+    "count": 4
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "cat-soups-stews",
+   "slug": "soups-stews",
+   "name": {
+    "km": "សម្ល និងស្ងោរ",
+    "en": "Soups and stews"
+   }
+  },
+  {
+   "id": "cat-main-dishes",
+   "slug": "main-dishes",
+   "name": {
+    "km": "ម្ហូបគោល និងឆា",
+    "en": "Main dishes & Stir-fries"
+   }
+  },
+  {
+   "id": "cat-rice-noodles",
+   "slug": "rice-noodles",
+   "name": {
+    "km": "បាយ និងមី",
+    "en": "Rice and noodles"
+   }
+  },
+  {
+   "id": "cat-salads",
+   "slug": "salads",
+   "name": {
+    "km": "ញាំ ភ្លា និងបុក",
+    "en": "Salads & Pounded"
+   }
+  },
+  {
+   "id": "cat-dips-sauces",
+   "slug": "dips-sauces",
+   "name": {
+    "km": "ទឹកជ្រលក់",
+    "en": "Dips & Sauces"
+   }
+  },
+  {
+   "id": "cat-desserts",
+   "slug": "desserts",
+   "name": {
+    "km": "បង្អែម និងអាហារសម្រន់",
+    "en": "Desserts & Snacks"
+   }
+  }
+ ]
+}

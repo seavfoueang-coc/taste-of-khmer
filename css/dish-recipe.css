@@ -1,0 +1,440 @@
+/* Pages: dish.html & recipe.html ONLY | Assigned: SATYA - Dish details, recipes, portion scaling & cook timers */
+
+/* Pages: dish.html, recipe.html | Assigned: SATYA - Breadcrumbs, dish hero, ingredients, servings scaler & recipe steps */
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  font-size: var(--ds-font-size-sm);
+  color: var(--ds-color-text-subtle);
+}
+
+.detail-hero {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+
+.detail-hero > * {
+  min-width: 0;
+}
+
+/* Pages: dish.html, recipe.html | Assigned: SATYA - Desktop photo + details split (>= 896px) */
+@media (min-width: 56rem) {
+  .detail-hero {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 2.5rem;
+  }
+}
+
+.detail-photo {
+  margin: 0;
+  border-radius: var(--ds-radius-lg);
+  overflow: hidden;
+  background-color: var(--ds-color-bg-subtle);
+  border: var(--ds-border-default);
+  aspect-ratio: 4 / 3;
+}
+
+.detail-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-title {
+  font-size: var(--ds-font-size-3xl);
+  margin-top: 0.5rem;
+}
+
+.detail-sub {
+  margin-top: 0.35rem;
+  font-size: var(--ds-font-size-lg);
+  color: var(--ds-color-accent-strong);
+}
+
+.detail-description {
+  margin-top: 1rem;
+  font-size: var(--ds-font-size-md);
+  color: var(--ds-color-text);
+  line-height: 1.7;
+}
+
+.info-panel {
+  margin-top: 1.75rem;
+  padding: 1.25rem;
+  background-color: var(--ds-color-surface);
+  border: var(--ds-border-default);
+  border-radius: var(--ds-radius-lg);
+}
+
+.info-panel-flush {
+  margin-top: 0;
+}
+
+.info-panel h2,
+.info-panel h3 {
+  font-size: var(--ds-font-size-xl);
+  margin-bottom: 0.75rem;
+}
+
+.recipe-link-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border: var(--ds-border-default);
+  border-radius: var(--ds-radius-md);
+  background-color: var(--ds-color-bg);
+}
+
+.recipe-link-card:hover {
+  border-color: var(--ds-color-primary);
+}
+
+.recipe-link-title {
+  color: var(--ds-color-primary);
+  font-weight: var(--ds-font-weight-semibold);
+}
+
+.recipe-link-meta {
+  display: block;
+  font-size: var(--ds-font-size-xs);
+  color: var(--ds-color-text-subtle);
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 1rem;
+}
+
+.tag-label {
+  font-size: var(--ds-font-size-xs);
+  color: var(--ds-color-text-subtle);
+}
+
+.recipe-grid {
+  display: grid;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.recipe-grid > * {
+  min-width: 0;
+}
+
+/* Page: recipe.html | Assigned: SATYA - Desktop ingredients sidebar + recipe steps split (>= 960px) */
+@media (min-width: 60rem) {
+  .recipe-grid {
+    grid-template-columns: 22rem 1fr;
+    align-items: start;
+  }
+}
+
+.scaler-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: var(--ds-radius-md);
+  background-color: var(--ds-color-bg-subtle);
+}
+
+.scaler-label {
+  font-size: var(--ds-font-size-sm);
+  font-weight: var(--ds-font-weight-semibold);
+}
+
+.scaler-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.scaler-value {
+  min-width: 2rem;
+  text-align: center;
+}
+
+.scaler-btn {
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: var(--ds-radius-md);
+  border: var(--ds-border-strong);
+  background-color: var(--ds-color-surface);
+  font-weight: var(--ds-font-weight-bold);
+  color: var(--ds-color-primary);
+}
+
+.ingredient-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.ingredient-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--ds-color-bg-subtle);
+  font-size: var(--ds-font-size-sm);
+}
+
+.ingredient-line input[type='checkbox'] {
+  margin-top: 0.2rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: var(--ds-color-primary);
+}
+
+.ingredient-text {
+  cursor: pointer;
+}
+
+.ingredient-line.checked .ingredient-text {
+  text-decoration: line-through;
+  color: var(--ds-color-text-disabled);
+}
+
+.ingredient-qty {
+  font-weight: var(--ds-font-weight-semibold);
+  color: var(--ds-color-primary);
+}
+
+.steps-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.step-card {
+  display: grid;
+  grid-template-columns: 2.25rem 1fr;
+  gap: 1rem;
+  padding: 1.25rem;
+  background-color: var(--ds-color-surface);
+  border: var(--ds-border-default);
+  border-radius: var(--ds-radius-lg);
+  cursor: pointer;
+}
+
+.step-card > * {
+  min-width: 0;
+}
+
+.step-card.done {
+  background-color: var(--ds-color-success-bg);
+  border-color: var(--ds-color-success);
+}
+
+.step-num {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--ds-radius-circle);
+  background-color: var(--ds-color-primary);
+  color: var(--ds-color-on-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--ds-font-weight-semibold);
+  font-size: var(--ds-font-size-sm);
+}
+
+.step-card.done .step-num {
+  background-color: var(--ds-color-success);
+}
+
+.tips-list {
+  padding-left: 1.25rem;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+  font-size: var(--ds-font-size-sm);
+}
+
+/* Page: recipe.html | Assigned: SATYA - Print recipe layout */
+@media print {
+  .site-header,
+  .site-footer,
+  .breadcrumbs,
+  .hero-actions,
+  .scaler-controls {
+    display: none !important;
+  }
+}
+
+/* Page: recipe.html | Assigned: SATYA - Portion assistant calculator */
+/* Source: OpenAI Codex */
+.recipe-ref { margin-block: .8rem; font-size: .95rem; }
+.recipe-ref a { text-decoration: underline; }
+#step-progress { display: block; font-weight: 600; margin-block: .5rem; }
+.portion-form { display:grid; gap:.65rem; background:#f3f4e9; color:#243f32; padding:1rem; border:1px solid #dadfce; border-radius:1rem; margin:1rem 0; grid-template-columns:1fr; }
+.portion-form label { font-size:1.12rem; font-weight:700; }
+.portion-form input { min-width:0; padding:.75rem; border:1px solid #7c907e; border-radius:.5rem; font:inherit; background:white; color:inherit; }
+.portion-examples { display:flex; flex-wrap:wrap; gap:.4rem; }
+.portion-examples button { border:1px solid #93a894; border-radius:1rem; padding:.45rem .65rem; background:white; color:inherit; font:inherit; font-size:.9rem; cursor:pointer; }
+.portion-form output { font-weight:700; overflow-wrap:anywhere; }
+.portion-form output:empty, .portion-examples:empty {display:none}
+@media print { .portion-form > :not(output) {display:none} }
+
+/* Pages: dish.html, recipe.html | Assigned: SATYA - Protein choice selector for flexible Khmer dishes */
+.protein-picker {
+  margin-top: 1.1rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--ds-radius-md);
+  background-color: var(--ds-color-bg-subtle);
+  border: var(--ds-border-default);
+}
+
+.protein-picker-flush {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.protein-label {
+  display: block;
+  margin-bottom: 0.55rem;
+  font-size: var(--ds-font-size-xs);
+  font-weight: var(--ds-font-weight-semibold);
+  letter-spacing: var(--ds-letter-spacing-caps);
+  text-transform: uppercase;
+  color: var(--ds-color-accent-strong);
+}
+
+html[lang='km'] .protein-label {
+  font-size: var(--ds-font-size-sm);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.protein-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.protein-chips .chip {
+  min-height: 2.1rem;
+  padding: 0.28rem 0.75rem;
+  font-size: var(--ds-font-size-xs);
+}
+
+.recipe-link-card.is-selected {
+  border-color: var(--ds-color-primary);
+  background-color: var(--ds-color-bg-subtle);
+}
+
+.recipe-method-note {
+  color: var(--ds-color-accent-strong);
+  font-weight: var(--ds-font-weight-semibold);
+}
+
+/* Page: recipe.html | Assigned: SATYA - Cook mode, interactive step timers & big-pan hints */
+.steps-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.steps-head-row .section-subtitle {
+  margin-bottom: 0;
+}
+
+.cook-focus-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--ds-radius-md);
+  background-color: var(--ds-color-bg-subtle);
+  border: var(--ds-border-default);
+}
+
+.cook-focus-bar.hidden {
+  display: none;
+}
+
+.step-card.hidden {
+  display: none;
+}
+
+.step-timer-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.step-timer-btn,
+.step-timer-reset {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--ds-radius-pill);
+  border: var(--ds-border-strong);
+  background-color: var(--ds-color-bg);
+  color: var(--ds-color-primary);
+  font-size: var(--ds-font-size-xs);
+  font-weight: var(--ds-font-weight-semibold);
+}
+
+.step-timer-btn.is-running {
+  background-color: var(--ds-color-accent-strong);
+  border-color: var(--ds-color-accent-strong);
+  color: var(--ds-color-on-primary);
+}
+
+.step-timer-btn.is-done {
+  background-color: var(--ds-color-success);
+  border-color: var(--ds-color-success);
+  color: var(--ds-color-on-primary);
+}
+
+.ingredient-group-head {
+  font-size: var(--ds-font-size-xs);
+  font-weight: var(--ds-font-weight-semibold);
+  letter-spacing: var(--ds-letter-spacing-caps);
+  text-transform: uppercase;
+  color: var(--ds-color-accent-strong);
+  padding-top: 0.45rem;
+}
+
+html[lang='km'] .ingredient-group-head {
+  font-size: var(--ds-font-size-sm);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.step-watch {
+  font-size: var(--ds-font-size-sm);
+  color: var(--ds-color-accent-strong);
+}
+
+.big-pan-note {
+  margin-bottom: 0.75rem;
+  color: var(--ds-color-accent-strong);
+  font-weight: var(--ds-font-weight-medium);
+}
+
+.big-pan-note.hidden {
+  display: none;
+}

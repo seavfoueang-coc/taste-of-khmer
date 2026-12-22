@@ -1,0 +1,2970 @@
+{
+ "meta": {
+  "kind": "dataset-export",
+  "collection": "dishes"
+ },
+ "items": [
+  {
+   "id": "dish-smashed-cucumber-salad",
+   "slug": "smashed-cucumber-salad",
+   "order": 1,
+   "name": {
+    "km": "ញាំត្រសក់បុកខ្ទឹមស",
+    "en": "Smashed cucumber salad"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ម្ហូបបន្ទាប់បន្សំដ៏ស្រស់ស្រាយ! ត្រសក់ស្រួយត្រជាក់លាយទឹកជ្រលក់ខ្ទឹមស ជូរ ប្រៃ ផ្អែម ធ្វើរួចយ៉ាងរហ័ស។",
+    "en": "Crunchy, cool, and fresh! Smashed cucumbers in a garlic, lime, and chili dressing, ready in minutes."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 5,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-smashed-cucumber-salad"
+   ],
+   "mediaIds": [
+    "media-smashed-cucumber-salad"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-soft-scrambled-eggs",
+   "slug": "soft-scrambled-eggs",
+   "order": 2,
+   "name": {
+    "km": "ពងមាន់ឆាទន់ៗ",
+    "en": "Soft scrambled eggs"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ពងមាន់ឆាទន់រលោង សើមល្មម ឈ្ងុយក្លិនប៊ឺរ រោយស្លឹកខ្ទឹមពីលើ សម្រាប់អាហារពេលព្រឹកងាយៗ។",
+    "en": "Soft, silky scrambled eggs, still a little moist, with the smell of butter and a sprinkle of spring onion. An easy breakfast."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "breakfast"
+   ],
+   "level": "easy",
+   "timeMinutes": 5,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-soft-scrambled-eggs"
+   ],
+   "mediaIds": [
+    "media-soft-scrambled-eggs"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-tuna-mayo-rice-bowl",
+   "slug": "tuna-mayo-rice-bowl",
+   "order": 3,
+   "name": {
+    "km": "បាយត្រីធូណាម៉ាយ៉ូ",
+    "en": "Tuna mayo rice bowl"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "អាហាររហ័សទាន់ចិត្ត! បាយក្ដៅៗជាមួយត្រីធូណាម៉ាយ៉ូណេស ឈ្ងុយឆ្ងាញ់ មិនបាច់ដុតភ្លើង រួចក្នុង ៥ នាទី។",
+    "en": "A 5-minute meal with no cooking! Creamy tuna mayo on warm rice with crispy seaweed. Quick, easy, and tasty."
+   },
+   "categoryIds": [
+    "cat-rice-noodles"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 5,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-tuna-mayo-rice-bowl"
+   ],
+   "mediaIds": [
+    "media-tuna-mayo-rice-bowl"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-acacia-leaf-omelette",
+   "slug": "acacia-leaf-omelette",
+   "order": 4,
+   "name": {
+    "km": "ពងចៀនស្អំ",
+    "en": "Acacia leaf omelette"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ម្ហូបតាមផ្ទះដែលអ្នកស្រុកចូលចិត្ត! ពងមាន់ចៀនជាមួយស្លឹកស្អំក្លិនឈ្ងុយ ធ្វើរួចក្នុងរយៈពេលប្រហែល ១០ នាទី។",
+    "en": "A Khmer home favorite! Egg fried with fragrant saom leaves, ready in about 10 minutes."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-acacia-leaf-omelette"
+   ],
+   "mediaIds": [
+    "media-acacia-leaf-omelette"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-banana-oat-pancakes",
+   "slug": "banana-oat-pancakes",
+   "order": 5,
+   "name": {
+    "km": "នំផេនខេកអូតចេក",
+    "en": "Banana oat pancakes"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "អាហារពេលព្រឹកផ្អែមធម្មជាតិ! នំផេនខេកចេក និងអូតទន់ក្រអូប មិនប្រើម្សៅ និងងាយធ្វើ។",
+    "en": "A naturally sweet breakfast! Soft pancakes made from ripe bananas and oats, with no flour. Quick and easy."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "meals": [
+    "breakfast",
+    "dessert"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-banana-oat-pancakes"
+   ],
+   "mediaIds": [
+    "media-banana-oat-pancakes"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-corn-cheese-toast",
+   "slug": "corn-cheese-toast",
+   "order": 6,
+   "name": {
+    "km": "នំប៉័ងអាំងពោតឈីស",
+    "en": "Corn cheese toast"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "នំប៉័ងស្រួយខាងក្រៅ ទន់ខាងក្នុង ពោតផ្អែមឈ្ងុយ និងឈីសរលាយយឺតឆ្ងាញ់ ធ្វើរួចក្នុងរយៈពេលប្រហែល ១០ នាទី។",
+    "en": "Toast that is crisp outside and soft inside, topped with sweet corn and stretchy melted cheese. Ready in about 10 minutes."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy"
+    ],
+    "km": [
+     "ងាយ"
+    ]
+   },
+   "recipeIds": [
+    "rec-corn-cheese-toast"
+   ],
+   "mediaIds": [
+    "media-corn-cheese-toast"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-creamy-cucumber-salad",
+   "slug": "creamy-cucumber-salad",
+   "order": 7,
+   "name": {
+    "km": "សាឡាដត្រសក់ទឹកជ្រលក់គ្រីម",
+    "en": "Creamy cucumber salad"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សាឡាដត្រសក់ស្រួយត្រជាក់ ជាមួយទឹកជ្រលក់គ្រីមពីយ៉ាអួរ ឬម៉ាយ៉ូណេស ខ្ទឹមបារាំងពណ៌ស្វាយ និងជីរ ញ៉ាំផ្ទាប់ជាមួយសាច់អាំង ឬត្រីចៀន។",
+    "en": "Crisp, cold cucumber in a creamy yogurt or mayonnaise dressing with red onion and dill. Great next to grilled meat or fried fish."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-creamy-cucumber-salad"
+   ],
+   "mediaIds": [
+    "media-creamy-cucumber-salad"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-crispy-duck-egg",
+   "slug": "crispy-duck-egg",
+   "order": 8,
+   "name": {
+    "km": "ពងទាចៀនស្រួយ",
+    "en": "Crispy fried duck egg"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ពងទាចៀនប៉ោងស្រួយក្រហមខាងក្រៅ ទន់ឈ្ងុយខាងក្នុង ញ៉ាំជាមួយទឹកត្រីម្ទេសខ្ទឹមស និងបាយក្ដៅៗ។",
+    "en": "A puffy duck egg omelette, crispy and golden outside and soft inside, with a chili and garlic fish sauce dip."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-crispy-duck-egg"
+   ],
+   "mediaIds": [
+    "media-crispy-duck-egg"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-french-toast",
+   "slug": "french-toast",
+   "order": 9,
+   "name": {
+    "km": "នំប៉័ងចៀនពងមាន់ទឹកដោះគោ",
+    "en": "French toast with berries"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "នំប៉័ងជ្រលក់ពងមាន់ និងទឹកដោះគោ ចៀនជាមួយប៊ឺឲ្យក្រហមឈ្ងុយ ខាងក្នុងទន់ ញ៉ាំជាមួយផ្លែប៊ឺរីស្រស់ និងទឹកឃ្មុំ។",
+    "en": "Bread soaked in egg and milk, fried in butter until golden and soft inside. Served with fresh berries and honey."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "meals": [
+    "breakfast",
+    "snack",
+    "dessert"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy"
+    ],
+    "km": [
+     "ងាយ"
+    ]
+   },
+   "recipeIds": [
+    "rec-french-toast"
+   ],
+   "mediaIds": [
+    "media-french-toast"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-fried-eggs-chili-fish-sauce",
+   "slug": "fried-eggs-chili-fish-sauce",
+   "order": 10,
+   "name": {
+    "km": "ពងមាន់ចៀនជាមួយទឹកត្រីម្ទេស",
+    "en": "Crispy fried eggs with chili fish sauce"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ពងមាន់ចៀនក្នុងប្រេងក្តៅ គែមប៉ោងស្រួយឈ្ងុយ ញ៉ាំជាមួយទឹកត្រីម្ទេសហឹរ ជូរ ប្រៃ ផ្អែម និងបាយសក្តៅៗ។",
+    "en": "Eggs fried in hot oil until the edges puff up golden and crispy, served with a spicy, sour, salty, and sweet chili fish sauce and hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-fried-eggs-chili-fish-sauce"
+   ],
+   "mediaIds": [
+    "media-fried-eggs-chili-fish-sauce"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-fried-noodles",
+   "slug": "fried-noodles",
+   "order": 11,
+   "name": {
+    "km": "មីឆា",
+    "en": "Fried noodles with egg and greens"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "មីឆាបែបផ្ទះដ៏ឈ្ងុយឆ្ងាញ់! មីលឿងឆាជាមួយពងមាន់ និងបន្លែបៃតងស្រួយៗ រហ័ស ឆ្អែត និងចំណាយតិច។",
+    "en": "Street-food taste made easy at home! Yellow noodles stir-fried with egg and crunchy greens in about 10 minutes."
+   },
+   "categoryIds": [
+    "cat-rice-noodles"
+   ],
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-fried-noodles"
+   ],
+   "mediaIds": [
+    "media-fried-noodles"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-hand-torn-cabbage-stir-fry",
+   "slug": "hand-torn-cabbage-stir-fry",
+   "order": 12,
+   "name": {
+    "km": "ស្ពៃក្តោបឆាបែបចិន",
+    "en": "Hand-torn cabbage stir-fry"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ស្ពៃក្តោបហែកដោយដៃ ឆាភ្លើងខ្លាំងឱ្យស្រួយ ជាមួយខ្ទឹមស ម្ទេសក្រៀម និងទឹកជ្រលក់ជូរអែមប្រៃហឹរតិចៗ ញ៉ាំជាមួយបាយក្តៅៗ។",
+    "en": "Hand-torn cabbage, stir-fried fast over high heat so it stays crunchy, with garlic, dried chili, and a sweet, sour, salty, slightly spicy sauce. Eat it with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-hand-torn-cabbage-stir-fry"
+   ],
+   "mediaIds": [
+    "media-hand-torn-cabbage-stir-fry"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pancakes",
+   "slug": "pancakes",
+   "order": 13,
+   "name": {
+    "km": "នំផេនខេក",
+    "en": "Pancakes"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "នំផេនខេកទន់ស្ពោត ក្លិនឈ្ងុយប៊ឺ ខ្នាតសម្រាប់មនុស្សម្នាក់ (២ ទៅ ៣ បន្ទះតូច) ញ៉ាំជាមួយប៊ឺ និងទឹកឃ្មុំ ឬទឹកសេរ៉ូ។",
+    "en": "Soft, fluffy pancakes sized for one person (2 to 3 small pancakes). Serve with butter and honey or syrup."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pancakes"
+   ],
+   "mediaIds": [
+    "media-pancakes"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pig-ear-salad",
+   "slug": "pig-ear-salad",
+   "order": 14,
+   "name": {
+    "km": "ញាំត្រចៀកជ្រូក",
+    "en": "Spicy pig ear salad"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ត្រចៀកជ្រូកស្ងោរហាន់ស្តើងៗ ស្រួយឆ្ងាញ់ ច្របល់ជាមួយទឹកញាំជូរ ហឹរ ប្រៃ ផ្អែម ប៉េងប៉ោះ និងជីក្រអូប។",
+    "en": "Thin slices of boiled pig ear, crunchy and chewy, tossed in a sour, spicy, salty, and sweet dressing with tomato and fresh herbs."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pig-ear-salad"
+   ],
+   "mediaIds": [
+    "media-pig-ear-salad"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pork-omelette",
+   "slug": "pork-omelette",
+   "order": 15,
+   "name": {
+    "km": "ពងមាន់ចៀនសាច់ជ្រូក",
+    "en": "Pork omelette"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ម្ហូបប្រចាំថ្ងៃដ៏ឈ្ងុយឆ្ងាញ់! ពងមាន់ចៀនឡើងក្រហមល្អ លាយសាច់ជ្រូកចិញ្ច្រាំទន់ៗ ងាយធ្វើ និងឆ្អែតពោះ។",
+    "en": "An everyday favorite! A fluffy golden omelette full of minced pork. Simple to make and filling."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pork-omelette"
+   ],
+   "mediaIds": [
+    "media-pork-omelette"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-quick-tortilla-pizza",
+   "slug": "quick-tortilla-pizza",
+   "order": 16,
+   "name": {
+    "km": "ភីហ្សានំបុ័ងបន្ទះរហ័ស",
+    "en": "Quick tortilla pizza"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "អាហារសម្រន់ដ៏ឈ្ងុយឆ្ងាញ់! នំបុ័ងបន្ទះអាំងស្រួយៗជាមួយឈីសរលាយ និងសាច់ហាំ ងាយធ្វើក្នុងខ្ទះត្រឹម ១០ នាទី។",
+    "en": "Crispy, cheesy, and ready in 10 minutes! A pan-toasted tortilla filled with melted cheese, ham, and sweet corn."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "meals": [
+    "snack"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy"
+    ],
+    "km": [
+     "ងាយ"
+    ]
+   },
+   "recipeIds": [
+    "rec-quick-tortilla-pizza"
+   ],
+   "mediaIds": [
+    "media-quick-tortilla-pizza"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-spiral-cucumber-salad",
+   "slug": "spiral-cucumber-salad",
+   "order": 17,
+   "name": {
+    "km": "ត្រសក់ក្រឡុកគ្រឿងហឹរ",
+    "en": "Spicy spiral cucumber salad"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ត្រសក់កាត់ជារង្វេលស្អាត ស្រួយខ្ញោក ស្រោចទឹកជ្រលក់ស៊ីអ៊ីវ ទឹកខ្មេះ និងប្រេងម្ទេសហឹរឈ្ងុយ រោយល្ងលីងពីលើ ធ្វើរួចរហ័ស។",
+    "en": "Crunchy cucumbers cut into pretty spirals and dressed with soy sauce, vinegar, and spicy chili oil, topped with toasted sesame seeds. Quick to make."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-spiral-cucumber-salad"
+   ],
+   "mediaIds": [
+    "media-spiral-cucumber-salad"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-stir-fried-morning-glory",
+   "slug": "stir-fried-morning-glory",
+   "order": 18,
+   "name": {
+    "km": "ឆាត្រកួន",
+    "en": "Stir-fried morning glory"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "បន្លែឆាបែបខ្មែរដ៏ពេញនិយម! ត្រកួនស្រួយៗឆាជាមួយខ្ទឹមសឈ្ងុយ រហ័សទាន់ចិត្ត និងឆ្ងាញ់ពិសា។",
+    "en": "A favorite Khmer stir-fry! Crisp morning glory with fragrant garlic. Quick, tasty, and great with any meal."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-stir-fried-morning-glory"
+   ],
+   "mediaIds": [
+    "media-stir-fried-morning-glory"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-tomato-egg-stir-fry",
+   "slug": "tomato-egg-stir-fry",
+   "order": 19,
+   "name": {
+    "km": "ពងមាន់ឆាប៉េងប៉ោះ",
+    "en": "Tomato and egg stir-fry"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ពងមាន់ទន់ប៉ោងល្មម ឆាជាមួយប៉េងប៉ោះជូរអែម មានទឹកស៊ុបខាប់ល្មមសម្រាប់ស្រោចលើបាយក្តៅៗ។",
+    "en": "Soft, fluffy egg in a sweet and tangy tomato sauce, with just enough sauce to spoon over hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 10,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-tomato-egg-stir-fry"
+   ],
+   "mediaIds": [
+    "media-tomato-egg-stir-fry"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-cabbage-pork-belly-stir-fry",
+   "slug": "cabbage-pork-belly-stir-fry",
+   "order": 20,
+   "name": {
+    "km": "ឆាស្ពៃក្តោបសាច់ជ្រូកបីជាន់",
+    "en": "Stir-fried cabbage with pork belly"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សាច់ជ្រូកបីជាន់ចៀនឱ្យចេញខ្លាញ់ឡើងក្រហមឈ្ងុយ ឆាជាមួយស្ពៃក្តោបស្រួយផ្អែម ខ្ទឹមស ម្ទេស និងប្រេងខ្យង ញ៉ាំជាមួយបាយក្តៅៗ។",
+    "en": "Pork belly fried until golden and fragrant, then stir-fried with sweet, crunchy cabbage, garlic, chili, and oyster sauce. Eat it with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-cabbage-pork-belly-stir-fry"
+   ],
+   "mediaIds": [
+    "media-cabbage-pork-belly-stir-fry"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-green-mango-salad",
+   "slug": "green-mango-salad",
+   "order": 21,
+   "name": {
+    "km": "ញាំស្វាយត្រីឆ្អើរ",
+    "en": "Green mango salad with smoked fish"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "រសជាតិជូរ ផ្អែម ប្រៃ ជក់មាត់! ស្វាយខ្ចីស្រួយៗលាយត្រីឆ្អើរឈ្ងុយ មិនបាច់ចម្អិន ធ្វើភ្លាមញ៉ាំភ្លាម។",
+    "en": "Sour, sweet, and salty all at once! Crunchy green mango with smoky fish, and no cooking needed."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "meals": [
+    "lunch",
+    "snack"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-green-mango-salad"
+   ],
+   "mediaIds": [
+    "media-green-mango-salad"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-luffa-egg-stir-fry",
+   "slug": "luffa-egg-stir-fry",
+   "order": 22,
+   "name": {
+    "km": "ឆាននោងជាមួយពងមាន់",
+    "en": "Stir-fried luffa with eggs"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ននោងខ្ចីឆាភ្លើងខ្លាំង នៅពណ៌បៃតងស្រស់ ទន់ផ្អែម ច្របល់ជាមួយពងមាន់ចៀនឈ្ងុយ ធ្វើបានលឿន ញ៉ាំជាមួយបាយក្តៅៗ។",
+    "en": "Young luffa stir-fried over high heat so it stays bright green, soft, and sweet, tossed with fragrant scrambled egg. Quick to make and great with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-luffa-egg-stir-fry"
+   ],
+   "mediaIds": [
+    "media-luffa-egg-stir-fry"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-onion-omelette",
+   "slug": "onion-omelette",
+   "order": 23,
+   "name": {
+    "km": "ពងមាន់ចៀនខ្ទឹមបារាំង",
+    "en": "Pan-fried onion omelette"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ពងមាន់ចៀនមូលស្អាត ពណ៌លឿងក្រហម ជាមួយខ្ទឹមបារាំងឆាទន់ឈ្ងុយផ្អែម ញ៉ាំជាមួយបាយក្តៅៗ។",
+    "en": "A round, golden omelette with soft, sweet fried onions. Eat it with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-onion-omelette"
+   ],
+   "mediaIds": [
+    "media-onion-omelette"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pork-green-bean-stir-fry",
+   "slug": "pork-green-bean-stir-fry",
+   "order": 24,
+   "name": {
+    "km": "ឆាសាច់ជ្រូកសណ្តែកបារាំង",
+    "en": "Stir-fried pork with green beans"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សណ្ដែកបារាំងស្រួយខៀវស្រស់ ឆាជាមួយសាច់ជ្រូកទន់ឆ្ងាញ់ ក្នុងទឹកប្រេងខ្យងឈ្ងុយ ធ្វើរួចរហ័ស។",
+    "en": "Crisp, bright green beans stir-fried with tender pork in a savory oyster sauce. Quick and easy."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pork-green-bean-stir-fry"
+   ],
+   "mediaIds": [
+    "media-pork-green-bean-stir-fry"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pork-larb",
+   "slug": "pork-larb",
+   "order": 25,
+   "name": {
+    "km": "ឡាបសាច់ជ្រូក",
+    "en": "Pork larb (larb moo)"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សាច់ជ្រូកចិញ្ច្រាំរំងាស់ ច្របល់ទឹកត្រី ទឹកក្រូចឆ្មារ ម្ទេសលីង អង្ករលីង និងជីក្រអូប ជូរហឹរប្រៃឈ្ងុយ ញ៉ាំផ្ទាប់បន្លែស្រស់ និងបាយក្តៅៗ។",
+    "en": "Minced pork tossed with fish sauce, lime juice, toasted chili, toasted rice powder, and fresh herbs. Sour, spicy, salty, and fragrant. Eat it with fresh vegetables and hot rice."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pork-larb"
+   ],
+   "mediaIds": [
+    "media-pork-larb"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pounded-long-bean-salad",
+   "slug": "pounded-long-bean-salad",
+   "order": 26,
+   "name": {
+    "km": "បុកសណ្តែកគួរ",
+    "en": "Pounded long bean salad"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សណ្តែកគួរខ្ចីស្រួយខ្ញោក បុកជាមួយប៉េងប៉ោះ ម្ទេស ខ្ទឹម និងទឹកប្រហុក រសជាតិហឹរ ជូរ ប្រៃ ផ្អែម ទឹកបុកខាប់ឈ្ងុយ។",
+    "en": "Crunchy young long beans pounded with tomato, chili, garlic, and prahok. Spicy, sour, salty, and sweet, with a thick, fragrant dressing."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pounded-long-bean-salad"
+   ],
+   "mediaIds": [
+    "media-pounded-long-bean-salad"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-soft-boiled-eggs-fish-sauce",
+   "slug": "soft-boiled-eggs-fish-sauce",
+   "order": 27,
+   "name": {
+    "km": "ពងស្ងោរទឹកត្រីជូរអែម",
+    "en": "Soft-boiled eggs with sweet and sour chili fish sauce"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ពងមាន់ស្ងោរពងក្រហមជ័រភ្នៅស្អាត សំបកងាយបក ញ៉ាំជាមួយទឹកត្រីម្ទេសជូរ អែម ប្រៃ ហឹរ និងបាយសក្តៅៗ។",
+    "en": "Eggs boiled to a soft, jammy yolk and peeled clean, served with a sour, sweet, salty, and spicy chili fish sauce and hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-soft-boiled-eggs-fish-sauce"
+   ],
+   "mediaIds": [
+    "media-soft-boiled-eggs-fish-sauce"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-soy-marinated-jammy-eggs",
+   "slug": "soy-marinated-jammy-eggs",
+   "order": 28,
+   "name": {
+    "km": "ពងមាន់ត្រាំទឹកស៊ីអ៊ីវជ័រភ្នៅ",
+    "en": "Soy-marinated jammy eggs (mayak eggs)"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ពងមាន់ស្ងោរពងក្រហមជ័រភ្នៅ ត្រាំក្នុងទឹកស៊ីអ៊ីវផ្អែមប្រៃ ខ្ទឹមស ស្លឹកខ្ទឹម ម្ទេស និងល្ងលីង ញ៉ាំជាមួយបាយក្តៅៗ។",
+    "en": "Soft-boiled eggs with jammy yolks, soaked in a sweet and salty soy marinade with garlic, spring onion, chili, and toasted sesame. Eat them on hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-soy-marinated-jammy-eggs"
+   ],
+   "mediaIds": [
+    "media-soy-marinated-jammy-eggs"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-stir-fried-blood-curd",
+   "slug": "stir-fried-blood-curd",
+   "order": 29,
+   "name": {
+    "km": "ឆាឈាមជ្រូក ឬឈាមទា",
+    "en": "Stir-fried blood curd with chives and chili"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ដុំឈាមទន់រលោង គ្មានក្លិនឆ្អាប ឆាជាមួយគូឆាយ ខ្ញី ម្ទេស និងទឹកឆាប្រេងខ្យងខាប់ៗ ញ៉ាំជាមួយបាយក្តៅៗ។",
+    "en": "Soft, smooth cubes of pork or duck blood curd, stir-fried with garlic chives, ginger, and chili in a light oyster sauce gravy. Eat it with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-stir-fried-blood-curd"
+   ],
+   "mediaIds": [
+    "media-stir-fried-blood-curd"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-sweet-sour-fried-eggs",
+   "slug": "sweet-sour-fried-eggs",
+   "order": 30,
+   "name": {
+    "km": "ពងមាន់ចៀនទឹកជ្រលក់ជូរអែម",
+    "en": "Sweet and sour fried eggs"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ពងមាន់ចៀនគែមស្រួយ ស្រោបទឹកជ្រលក់ជូរអែមប្រៃខាប់រលោង ជាមួយខ្ទឹមសចៀនឈ្ងុយ ញ៉ាំជាមួយបាយក្តៅៗ។",
+    "en": "Fried eggs with crispy edges, coated in a glossy sweet, sour and salty sauce with fragrant fried garlic. Eat them with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-sweet-sour-fried-eggs"
+   ],
+   "mediaIds": [
+    "media-sweet-sour-fried-eggs"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-cabbage-pork-ball-soup",
+   "slug": "cabbage-pork-ball-soup",
+   "order": 31,
+   "name": {
+    "km": "ស្ងោរស្ពៃបូកគោប្រហិតសាច់ជ្រូក",
+    "en": "Cabbage soup with pork balls"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សម្លស្ងោរងាយធ្វើ ទឹកស៊ុបផ្អែមធម្មជាតិពីស្ពៃបូកគោ និងប្រហិតសាច់ជ្រូកទន់ឈ្ងុយ ធ្វើរួចរហ័ស។",
+    "en": "A quick, easy soup with a naturally sweet broth, soft cabbage, and tender pork balls."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-cabbage-pork-ball-soup"
+   ],
+   "mediaIds": [
+    "media-cabbage-pork-ball-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-dried-fish-watermelon",
+   "slug": "dried-fish-watermelon",
+   "order": 32,
+   "name": {
+    "km": "ត្រីងៀតចៀនជាមួយឪឡឹក",
+    "en": "Fried dried fish with watermelon"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ត្រីងៀតចៀនក្រហមស្រួយក្រៅ ទន់ក្នុង ញ៉ាំផ្ទាប់ជាមួយឪឡឹកត្រជាក់ផ្អែម និងបាយក្ដៅៗ ប្រៃផ្អែមស្រស់ស្រាយ។",
+    "en": "Crispy fried salted fish with cold, sweet watermelon and hot rice. Salty, sweet, and refreshing together."
+   },
+   "categoryIds": [
+    "cat-salads"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-dried-fish-watermelon"
+   ],
+   "mediaIds": [
+    "media-dried-fish-watermelon"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-egg-mayo-sandwich",
+   "slug": "egg-mayo-sandwich",
+   "order": 33,
+   "name": {
+    "km": "នំប៉័ងសាំងវិចស្នូលពងមាន់ម៉ាយ៉ូណេស",
+    "en": "Egg mayo sandwich"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "នំប៉័ងសាច់ទន់រលោង ស្នូលពងមាន់ម៉ាយ៉ូណេសឈ្ងុយក្រែម ងាយស្រួលធ្វើបំផុត។",
+    "en": "Soft, smooth bread with a creamy egg and mayonnaise filling. One of the easiest things to make."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "level": "easy",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-egg-mayo-sandwich"
+   ],
+   "mediaIds": [
+    "media-egg-mayo-sandwich"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-fried-rice",
+   "slug": "fried-rice",
+   "order": 34,
+   "name": {
+    "km": "បាយឆា",
+    "en": "Fried rice"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ប្រែក្លាយបាយសល់ឲ្យទៅជាអាហារដ៏ឈ្ងុយឆ្ងាញ់! បាយឆាគ្រឿងគ្រប់មុខ រសជាតិមុតមាត់ ធ្វើរួចយ៉ាងរហ័ស។",
+    "en": "Turn leftover rice into a tasty meal! Fried rice with egg and vegetables, ready in minutes."
+   },
+   "categoryIds": [
+    "cat-rice-noodles"
+   ],
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-fried-rice"
+   ],
+   "mediaIds": [
+    "media-fried-rice"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-ginger-chicken",
+   "slug": "ginger-chicken",
+   "order": 35,
+   "name": {
+    "km": "ឆាខ្ញីសាច់មាន់",
+    "en": "Stir-fried ginger chicken"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សាច់មាន់ទន់ៗឆាជាមួយខ្ញីក្រអូបឈ្ងុយ រសជាតិប្រៃផ្អែមស្រាលៗ ជួយបង្កើនរសជាតិបាយមួយពេល។",
+    "en": "Tender chicken stir-fried with fragrant ginger in a light, sweet and savory sauce. Warming and easy to cook."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-ginger-chicken"
+   ],
+   "mediaIds": [
+    "media-ginger-chicken"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pork-and-rice",
+   "slug": "pork-and-rice",
+   "order": 36,
+   "name": {
+    "km": "បាយសាច់ជ្រូក",
+    "en": "Pork and rice"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "អាហារពេលព្រឹកដ៏ល្បីល្បាញរបស់កម្ពុជា! សាច់ជ្រូកប្រឡាក់គ្រឿងផ្អែមឈ្ងុយ ដាក់លើបាយក្ដៅៗ ងាយស្រួលធ្វើនៅផ្ទះ។",
+    "en": "Cambodia's famous breakfast! Sweet and savory marinated pork on rice, made easy in a pan at home."
+   },
+   "categoryIds": [
+    "cat-rice-noodles"
+   ],
+   "meals": [
+    "breakfast"
+   ],
+   "level": "easy",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pork-and-rice"
+   ],
+   "mediaIds": [
+    "media-pork-and-rice"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pork-mixed-vegetable-stir-fry",
+   "slug": "pork-mixed-vegetable-stir-fry",
+   "order": 37,
+   "name": {
+    "km": "ឆាសាច់ជ្រូកបន្លែគ្រប់មុខ",
+    "en": "Stir-fried pork with mixed vegetables"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សាច់ជ្រូកទន់ៗឆាជាមួយបន្លែចម្រុះពណ៌ស្រួយៗ ក្នុងទឹកប្រេងខ្យងឈ្ងុយឆ្ងាញ់ ធ្វើរួចរហ័ស និងមានបន្លែច្រើន។",
+    "en": "Tender pork stir-fried with colorful, crunchy vegetables in a savory oyster sauce. Quick, and full of vegetables."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Easy"
+    ],
+    "km": [
+     "ងាយ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pork-mixed-vegetable-stir-fry"
+   ],
+   "mediaIds": [
+    "media-pork-mixed-vegetable-stir-fry"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-seaweed-egg-tofu-soup",
+   "slug": "seaweed-egg-tofu-soup",
+   "order": 38,
+   "name": {
+    "km": "សម្លជីឆាយ",
+    "en": "Seaweed soup with egg tofu and pork balls"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សម្លទឹកស៊ុបថ្លាផ្អែមមុត ជាមួយជីឆាយ តៅហ៊ូស៊ុតទន់រលោង និងប្រហិតសាច់ជ្រូកឈ្ងុយឆ្ងាញ់ ធ្វើរួចរហ័ស។",
+    "en": "A clear, sweet soup with seaweed, silky egg tofu, and tender pork balls. Quick to make."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-seaweed-egg-tofu-soup"
+   ],
+   "mediaIds": [
+    "media-seaweed-egg-tofu-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-sour-water-lily-fish-soup",
+   "slug": "sour-water-lily-fish-soup",
+   "order": 39,
+   "name": {
+    "km": "សម្លម្ជូរព្រលិតកូនត្រី",
+    "en": "Sour water lily soup with small fish"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សម្លម្ជូរកូនត្រីជាមួយព្រលិតស្រួយ រសជាតិជូរ ប្រៃ ឈ្ងុយប្រហុក ទឹកសម្លថ្លា កូនត្រីមិនបែកសាច់ រោយម្អម និងម្ទេសទុំ។",
+    "en": "A clear, sour, and salty fish soup scented with prahok, with small fish that stay whole, crunchy water lily stems, rice paddy herb, and ripe chilies."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-sour-water-lily-fish-soup"
+   ],
+   "mediaIds": [
+    "media-sour-water-lily-fish-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-tamarind-shrimp",
+   "slug": "tamarind-shrimp",
+   "order": 40,
+   "name": {
+    "km": "បង្គាឆាទឹកអំពិលទុំ",
+    "en": "Shrimp in ripe tamarind sauce"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "បង្គាចៀនឡើងក្រហម ស្រោបទឹកអំពិលទុំរសជាតិជូរ អែម ប្រៃ ឈ្ងុយខ្ទឹមក្រហមបំពង ញ៉ាំជាមួយបាយក្ដៅៗ។",
+    "en": "Pan-fried shrimp coated in a sour, sweet, and salty ripe tamarind sauce, topped with crispy fried shallots."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Easy"
+    ],
+    "km": [
+     "ងាយ"
+    ]
+   },
+   "recipeIds": [
+    "rec-tamarind-shrimp"
+   ],
+   "mediaIds": [
+    "media-tamarind-shrimp"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-grilled-pressed-bananas",
+   "slug": "grilled-pressed-bananas",
+   "order": 41,
+   "name": {
+    "km": "ចេកអាំងខ្ទិះដូង",
+    "en": "Grilled pressed bananas with coconut sauce"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ចេកណាំវ៉ាអាំងសង្កត់សំប៉ែត ឈ្ងុយ ស្វិតផ្អែមល្មម ញ៉ាំជ្រលក់ជាមួយទឹកខ្ទិះដូងខាប់ ប្រៃផ្អែម និងស្លឹកខ្ទឹម។",
+    "en": "Nam wa bananas grilled and pressed flat, fragrant and chewy-sweet, dipped in a thick, sweet-salty coconut cream sauce with spring onion."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "meals": [
+    "snack",
+    "dessert"
+   ],
+   "level": "easy",
+   "timeMinutes": 25,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-grilled-pressed-bananas"
+   ],
+   "mediaIds": [
+    "media-grilled-pressed-bananas"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-sour-fish-soup",
+   "slug": "sour-fish-soup",
+   "order": 42,
+   "name": {
+    "km": "សម្លម្ជូរត្រី",
+    "en": "Sour fish soup"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សម្លម្ជូររសជាតិស្រស់ស្រាយ! ត្រីស្រស់ៗចម្អិនជាមួយម្នាស់ និងប៉េងប៉ោះ ជូរផ្អែមល្មម ញ៉ាំមិនចេះទ្រលាន់។",
+    "en": "Fresh, sour, and light! Fish cooked in a tamarind broth with sweet pineapple and ripe tomatoes."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 25,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-sour-fish-soup"
+   ],
+   "mediaIds": [
+    "media-sour-fish-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pounded-grilled-eggplant",
+   "slug": "pounded-grilled-eggplant",
+   "order": 43,
+   "name": {
+    "km": "បុកត្រប់ដុត",
+    "en": "Pounded grilled eggplant"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ត្រប់ដុតឈ្ងុយក្លិនផ្សែង បុកជាមួយម្ទេស ខ្ទឹម និងប្រហុកដុត រសជាតិហឹរ ប្រៃ ជូរ ផ្អែម ញ៉ាំជាមួយបាយក្ដៅៗ ត្រីអាំង និងបន្លែស្រស់។",
+    "en": "Smoky grilled eggplant pounded with grilled chili, garlic, shallot, and prahok. Spicy, salty, sour, and sweet. Eat it with hot rice, grilled fish, and fresh vegetables."
+   },
+   "categoryIds": [
+    "cat-dips-sauces"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 30,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pounded-grilled-eggplant"
+   ],
+   "mediaIds": [
+    "media-pounded-grilled-eggplant"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chicken-banana-blossom-sour-soup",
+   "slug": "chicken-banana-blossom-sour-soup",
+   "order": 44,
+   "name": {
+    "km": "ស្ងោរជ្រក់សាច់មាន់ត្រយូងចេក",
+    "en": "Sour chicken soup with banana blossom"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សាច់មាន់ស្ងោរជាមួយស្លឹកគ្រៃ រំដេង ស្លឹកក្រូចសើច និងត្រយូងចេកខ្ចី ទឹកស៊ុបជូរស្រស់ ឈ្ងុយប្រហើរ ត្រយូងចេកទន់ មិនចត់ មិនខ្មៅ។",
+    "en": "Chicken simmered with lemongrass, galangal, kaffir lime leaves, and young banana blossom in a fresh, sour, fragrant broth. The banana blossom stays soft, pale, and not bitter."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 35,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-chicken-banana-blossom-sour-soup"
+   ],
+   "mediaIds": [
+    "media-chicken-banana-blossom-sour-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-stuffed-winter-melon-soup",
+   "slug": "stuffed-winter-melon-soup",
+   "order": 45,
+   "name": {
+    "km": "ស្ងោរត្រឡាចញាត់សាច់ជ្រូក",
+    "en": "Stuffed winter melon soup"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "កង់ត្រឡាចញាត់សាច់ជ្រូកចិញ្ច្រាំ ស្ងោរក្នុងទឹកស៊ុបថ្លាឈ្ងុយ ត្រឡាចទន់ផ្អែម សាច់ជ្រូកណែនឆ្ងាញ់។",
+    "en": "Rings of winter melon stuffed with seasoned minced pork and simmered in a clear, fragrant broth until the melon is soft and sweet."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 35,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-stuffed-winter-melon-soup"
+   ],
+   "mediaIds": [
+    "media-stuffed-winter-melon-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chicken-rice-porridge",
+   "slug": "chicken-rice-porridge",
+   "order": 46,
+   "name": {
+    "km": "បបរមាន់",
+    "en": "Chicken rice porridge"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "អាហារក្ដៅៗដ៏ស្រួលខ្លួន! បបរទន់ល្មួតជាមួយសាច់មាន់ និងខ្ញីក្រអូប ល្អបំផុតសម្រាប់ពេលព្រឹក ឬថ្ងៃភ្លៀង។",
+    "en": "Warm and comforting! Soft rice porridge cooked with tender chicken and fragrant ginger."
+   },
+   "categoryIds": [
+    "cat-rice-noodles"
+   ],
+   "meals": [
+    "breakfast",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 40,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-chicken-rice-porridge"
+   ],
+   "mediaIds": [
+    "media-chicken-rice-porridge"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-samlor-ngam-nguv",
+   "slug": "samlor-ngam-nguv",
+   "order": 47,
+   "name": {
+    "km": "សម្លងាំងូវ",
+    "en": "Chicken soup with pickled lime"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សម្លខ្មែរបុរាណដ៏ឈ្ងុយឆ្ងាញ់! សម្លមាន់ទឹកថ្លារសជាតិជូរប្រៃមុតមាត់ពីក្រូចឆ្មាប្រៃ និងខ្ទឹមស ញ៉ាំហើយស្រឡះមាត់។",
+    "en": "A classic Khmer soup! A clear chicken broth with the bright sour and salty taste of pickled lime and garlic."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 40,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-samlor-ngam-nguv"
+   ],
+   "mediaIds": [
+    "media-samlor-ngam-nguv"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-stuffed-bitter-melon-soup",
+   "slug": "stuffed-bitter-melon-soup",
+   "order": 48,
+   "name": {
+    "km": "ស្ងោរម្រះញាត់សាច់ជ្រូក",
+    "en": "Stuffed bitter melon soup"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ម្រះញាត់សាច់ជ្រូកទន់ឈ្ងុយ ស្ងោរក្នុងទឹកស៊ុបថ្លាផ្អែមមុត ម្រះមិនសូវល្វីង ញ៉ាំក្ដៅៗជាមួយបាយ។",
+    "en": "Bitter melon filled with soft, savory pork, simmered in a clear, sweet broth. Not too bitter, and comforting with rice."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 40,
+   "cardTags": {
+    "en": [
+     "Easy",
+     "Budget"
+    ],
+    "km": [
+     "ងាយ",
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-stuffed-bitter-melon-soup"
+   ],
+   "mediaIds": [
+    "media-stuffed-bitter-melon-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chinese-herbal-chicken-soup",
+   "slug": "chinese-herbal-chicken-soup",
+   "order": 49,
+   "name": {
+    "km": "ស្ងោរមាន់ថ្នាំចិន",
+    "en": "Chinese herbal chicken soup"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ស្ងោរមាន់ទឹកស៊ុបថ្លា ឈ្ងុយក្លិនថ្នាំចិន ផ្អែមមុតធម្មជាតិ ជាមួយផ្សិតតុងកូវ និងឆៃថាវទន់ ញ៉ាំក្ដៅៗកក់ក្ដៅ។",
+    "en": "Chicken simmered with a Chinese herbal soup pack, shiitake mushrooms, and daikon. A fragrant, naturally sweet clear soup that is warm and comforting."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 45,
+   "cardTags": {
+    "en": [
+     "Easy"
+    ],
+    "km": [
+     "ងាយ"
+    ]
+   },
+   "recipeIds": [
+    "rec-chinese-herbal-chicken-soup"
+   ],
+   "mediaIds": [
+    "media-chinese-herbal-chicken-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-butter-roasted-onions",
+   "slug": "butter-roasted-onions",
+   "order": 50,
+   "name": {
+    "km": "ខ្ទឹមបារាំងដុតប៊ឺ",
+    "en": "Onion boil"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ខ្ទឹមបារាំងដុតទាំងមើម ញាត់ប៊ឺគ្រឿងនៅកណ្តាល សាច់ទន់ផ្អែមធម្មជាតិ ឈ្ងុយប៊ឺ រសជាតិហឹរ ប្រៃ ផ្អែម។",
+    "en": "Whole onions filled with spiced butter and roasted until soft and naturally sweet. Buttery, a little spicy, salty, and sweet."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 50,
+   "cardTags": {
+    "en": [
+     "Easy"
+    ],
+    "km": [
+     "ងាយ"
+    ]
+   },
+   "recipeIds": [
+    "rec-butter-roasted-onions"
+   ],
+   "mediaIds": [
+    "media-butter-roasted-onions"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pork-rib-pickled-greens-soup",
+   "slug": "pork-rib-pickled-greens-soup",
+   "order": 51,
+   "name": {
+    "km": "ស្ងោរជ្រក់ស្ពៃឆ្អឹងជំនីរជ្រូក",
+    "en": "Pork rib soup with pickled mustard greens"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សម្លស្ងោរទឹកថ្លា រសជាតិជូរស្រាលៗ ផ្អែមមុត ពីជ្រក់ស្ពៃ និងឆ្អឹងជំនីរជ្រូកផុយទន់ ញ៉ាំក្ដៅៗជាមួយបាយ។",
+    "en": "A clear, lightly sour soup with tender pork ribs and pickled mustard greens. Comforting with hot rice."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 50,
+   "cardTags": {
+    "en": [
+     "Easy"
+    ],
+    "km": [
+     "ងាយ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pork-rib-pickled-greens-soup"
+   ],
+   "mediaIds": [
+    "media-pork-rib-pickled-greens-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-beef-rib-daikon-soup",
+   "slug": "beef-rib-daikon-soup",
+   "order": 52,
+   "name": {
+    "km": "ស្ងោរឆ្អឹងជំនីរគោជាមួយឆៃថាវ",
+    "en": "Beef rib and daikon soup"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សម្លស្ងោរទឹកថ្លា ឆ្អឹងជំនីរគោផុយទន់ និងឆៃថាវផ្អែមធម្មជាតិ ក្រអូបឫសជីវ៉ាន់ស៊ុយ ញ៉ាំក្ដៅៗស្រួលខ្លួន។",
+    "en": "A clear, comforting soup with tender beef ribs and naturally sweet daikon, scented with coriander root."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "easy",
+   "timeMinutes": 70,
+   "cardTags": {
+    "en": [
+     "Easy"
+    ],
+    "km": [
+     "ងាយ"
+    ]
+   },
+   "recipeIds": [
+    "rec-beef-rib-daikon-soup"
+   ],
+   "mediaIds": [
+    "media-beef-rib-daikon-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-beef-lok-lak",
+   "slug": "beef-lok-lak",
+   "order": 53,
+   "name": {
+    "km": "ឡុកឡាក់សាច់គោ",
+    "en": "Beef lok lak"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សាច់គោទន់ជក់មាត់ ឆាភ្លើងខ្លាំងឈ្ងុយ ផ្ទាប់បន្លែស្រស់ៗ និងទឹកជ្រលក់ម្រេចក្រូចឆ្មា រសជាតិដើមពិតៗ។",
+    "en": "Juicy seared beef cubes on fresh vegetables, with a Kampot pepper and lime dipping sauce."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [],
+    "km": []
+   },
+   "recipeIds": [
+    "rec-beef-lok-lak"
+   ],
+   "mediaIds": [
+    "media-beef-lok-lak"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-steamed-egg",
+   "slug": "steamed-egg",
+   "order": 54,
+   "name": {
+    "km": "ពងមាន់ចំហុយ",
+    "en": "Silky steamed egg"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ពងមាន់ចំហុយទន់រលោងដូចចាហួយ ស្រោចទឹកស៊ីអ៊ីវ និងប្រេងល្ង រោយស្លឹកខ្ទឹម ញ៉ាំជាមួយបាយក្តៅៗ។",
+    "en": "Smooth, silky steamed egg topped with soy sauce, sesame oil, and spring onion. Eat it with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 15,
+   "cardTags": {
+    "en": [
+     "Budget"
+    ],
+    "km": [
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-steamed-egg"
+   ],
+   "mediaIds": [
+    "media-steamed-egg"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-fried-fish-ginger-soybeans",
+   "slug": "fried-fish-ginger-soybeans",
+   "order": 55,
+   "name": {
+    "km": "ត្រីចៀនចួន",
+    "en": "Fried fish with ginger and fermented soybeans"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "កង់ត្រីចៀនក្រៀមស្រួយក្រៅ ទន់ក្នុង ស្រោចសៀងខ្ញីឆាឈ្ងុយ ជូរអែមប្រៃល្មម មិនប្រៃជ្រុល ញ៉ាំជាមួយបាយក្តៅៗ។",
+    "en": "Fish steaks fried until crisp outside and soft inside, topped with fragrant ginger and fermented soybeans in a sweet, salty, slightly tangy sauce. Eat it with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Budget"
+    ],
+    "km": [
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-fried-fish-ginger-soybeans"
+   ],
+   "mediaIds": [
+    "media-fried-fish-ginger-soybeans"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pork-long-bean-kroeung",
+   "slug": "pork-long-bean-kroeung",
+   "order": 56,
+   "name": {
+    "km": "ឆាគ្រឿងសាច់ជ្រូកជាមួយសណ្តែកគួរ",
+    "en": "Stir-fried pork and long beans with kroeung"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សាច់ជ្រូកឆាគ្រឿងបុកក្រអូប ជាមួយសណ្ដែកកួរស្រួយ រសជាតិហឹរ ប្រៃ ផ្អែម ញ៉ាំជាមួយបាយក្ដៅៗ។",
+    "en": "Pork stir-fried in fragrant kroeung with crunchy long beans. Spicy, salty, and a little sweet. Great with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 20,
+   "cardTags": {
+    "en": [
+     "Budget"
+    ],
+    "km": [
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pork-long-bean-kroeung"
+   ],
+   "mediaIds": [
+    "media-pork-long-bean-kroeung"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-prahok-ktis",
+   "slug": "prahok-ktis",
+   "order": 57,
+   "name": {
+    "km": "ប្រហុកខ្ទិះ",
+    "en": "Prahok ktis"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "រសជាតិដើមដ៏ឈ្ងុយឆ្ងាញ់! ប្រហុកខ្ទិះសាច់ជ្រូក និងខ្ទិះដូងខាប់ៗ ក្រអូបគ្រឿង ផ្ទាប់ជាមួយបន្លែស្រស់ៗ។",
+    "en": "Rich, creamy, and truly Khmer! Minced pork and prahok cooked in coconut milk, served with fresh raw vegetables."
+   },
+   "categoryIds": [
+    "cat-dips-sauces"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 25,
+   "cardTags": {
+    "en": [],
+    "km": []
+   },
+   "recipeIds": [
+    "rec-prahok-ktis"
+   ],
+   "mediaIds": [
+    "media-prahok-ktis"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-sweet-salty-pork-ribs",
+   "slug": "sweet-salty-pork-ribs",
+   "order": 58,
+   "name": {
+    "km": "ឆ្អឹងជំនីរចៀនប្រៃអែម",
+    "en": "Sweet and salty fried pork ribs"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ឆ្អឹងជំនីរជ្រូកចៀនឡើងក្រហម ស្រោបទឹកជ្រលក់ប្រៃអែមខាប់រលោង ញ៉ាំជាមួយបាយក្ដៅៗ ឆ្ងាញ់ជាប់មាត់!",
+    "en": "Golden fried pork ribs coated in a glossy sweet and salty sauce. Great with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 25,
+   "cardTags": {
+    "en": [],
+    "km": []
+   },
+   "recipeIds": [
+    "rec-sweet-salty-pork-ribs"
+   ],
+   "mediaIds": [
+    "media-sweet-salty-pork-ribs"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-teuk-kroeung",
+   "slug": "teuk-kroeung",
+   "order": 59,
+   "name": {
+    "km": "ទឹកគ្រឿង",
+    "en": "Teuk kroeung (fish and prahok dip)"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ទឹកគ្រឿងសាច់ត្រីស្ងោរបុកជាមួយសណ្តែកដីលីង ខ្ទឹមអាំង និងទឹកប្រហុក រសជាតិជូរ ប្រៃ ផ្អែមតិចៗ ញ៉ាំផ្ទាប់ជាមួយអន្លក់ស្រស់ៗ។",
+    "en": "A Khmer dip of poached fish pounded with roasted peanuts, roasted garlic and shallots, and prahok broth. Sour, salty, and a little sweet, eaten with fresh vegetables."
+   },
+   "categoryIds": [
+    "cat-dips-sauces"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 25,
+   "cardTags": {
+    "en": [
+     "Budget"
+    ],
+    "km": [
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-teuk-kroeung"
+   ],
+   "mediaIds": [
+    "media-teuk-kroeung"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-kroeung-duck-eggs",
+   "slug": "kroeung-duck-eggs",
+   "order": 60,
+   "name": {
+    "km": "ឆាគ្រឿងពងទា",
+    "en": "Duck eggs stir-fried with kroeung"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ពងទាស្ងោរចៀនឲ្យក្រហមស្អាត រួចឆាជាមួយគ្រឿងបុកឈ្ងុយ រសជាតិហឹរ ប្រៃ ផ្អែម ទឹកគ្រឿងខាប់ជាប់ពងទា ញ៉ាំជាមួយបាយក្ដៅៗ។",
+    "en": "Boiled duck eggs, fried until golden, then tossed in a fragrant kroeung sauce. Spicy, salty, and sweet, with a thick sauce that clings to the eggs. Great with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 30,
+   "cardTags": {
+    "en": [
+     "Budget"
+    ],
+    "km": [
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-kroeung-duck-eggs"
+   ],
+   "mediaIds": [
+    "media-kroeung-duck-eggs"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-creme-caramel",
+   "slug": "creme-caramel",
+   "order": 61,
+   "name": {
+    "km": "នំការ៉ាមែល",
+    "en": "Crème caramel"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "នំការ៉ាមែលបែបងាយៗ ប្រើគ្រឿងផ្សំតិច សាច់នំទន់រលោងដូចតៅហ៊ូ ជាមួយទឹកស្ករការ៉ាមែលផ្អែមល្ហែម ខ្នាតសម្រាប់មនុស្សម្នាក់ (១ ពែងធំ ឬ ២ កូនពែងតូច)។",
+    "en": "An easy crème caramel with just a few ingredients: a custard as smooth as silken tofu under a sweet caramel sauce. Makes 1 large cup or 2 small cups for one person."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "meals": [
+    "snack",
+    "dessert"
+   ],
+   "level": "medium",
+   "timeMinutes": 35,
+   "cardTags": {
+    "en": [
+     "Budget"
+    ],
+    "km": [
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-creme-caramel"
+   ],
+   "mediaIds": [
+    "media-creme-caramel"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-pork-rib-kroeung",
+   "slug": "pork-rib-kroeung",
+   "order": 62,
+   "name": {
+    "km": "ឆាគ្រឿងឆ្អឹងជំនីជ្រូក",
+    "en": "Pork ribs stir-fried with kroeung"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ឆ្អឹងជំនីជ្រូកឆាជាមួយគ្រឿងបុក ម្ទេសឆ្អើរ និងស្លឹកក្រូចសើច រំងាស់ឱ្យផុយ ទឹករីងខាប់ៗ ឈ្ងុយគ្រឿង ញ៉ាំជាមួយបាយក្តៅៗ។",
+    "en": "Pork ribs stir-fried with kroeung paste, dried chili, and kaffir lime leaves, then simmered until tender in a thick, fragrant sauce. Eat it with hot rice."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 35,
+   "cardTags": {
+    "en": [
+     "Budget"
+    ],
+    "km": [
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-pork-rib-kroeung"
+   ],
+   "mediaIds": [
+    "media-pork-rib-kroeung"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-crab-winter-melon-soup",
+   "slug": "crab-winter-melon-soup",
+   "order": 63,
+   "name": {
+    "km": "សម្លប្រហើរក្តាម",
+    "en": "Field crab soup with winter melon"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "សម្លប្រហើរទឹកក្ដាមស្រែផ្អែមឆ្ងាញ់ ជាមួយត្រឡាចទន់ត្រជាក់ និងក្លិនឈ្ងុយស្លឹកបាស ឬស្លឹកម្រុំ ម្ហូបផ្ទះខ្មែរបុរាណ។",
+    "en": "A classic Khmer home soup: sweet rice field crab broth with soft winter melon and fragrant leaves."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 40,
+   "cardTags": {
+    "en": [
+     "Budget"
+    ],
+    "km": [
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-crab-winter-melon-soup"
+   ],
+   "mediaIds": [
+    "media-crab-winter-melon-soup"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-kuy-teav",
+   "slug": "kuy-teav",
+   "order": 64,
+   "name": {
+    "km": "គុយទាវ",
+    "en": "Kuy teav (noodle soup)"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "គុយទាវទឹកថ្លាឈ្ងុយឆ្ងាញ់! ទឹកស៊ុបរសជាតិដើមផ្អែមឆ្ងាញ់ ជាមួយសាច់ និងគ្រឿងផ្សំស្រស់ៗ ធ្វើបាននៅផ្ទះ។",
+    "en": "Comforting Cambodian noodle soup! Soft rice noodles in a clear pork broth, topped with fresh herbs and fried garlic."
+   },
+   "categoryIds": [
+    "cat-rice-noodles"
+   ],
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "level": "medium",
+   "timeMinutes": 45,
+   "cardTags": {
+    "en": [],
+    "km": []
+   },
+   "recipeIds": [
+    "rec-kuy-teav"
+   ],
+   "mediaIds": [
+    "media-kuy-teav"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-caramelized-pork-and-eggs",
+   "slug": "caramelized-pork-and-eggs",
+   "order": 65,
+   "name": {
+    "km": "ខសាច់ជ្រូក",
+    "en": "Caramelized pork and eggs"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ស្នាដៃម្ហូបផ្ទះខ្មែរដ៏ឈ្ងុយឆ្ងាញ់! សាច់ជ្រូក និងពងមាន់ខចូលជាតិស្ករត្នោត រសជាតិផ្អែមប្រៃ ញ៉ាំជាមួយបាយក្ដៅៗ។",
+    "en": "Rich Khmer home cooking! Pork belly and eggs slowly cooked in a sweet and salty palm sugar sauce until very tender."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "medium",
+   "timeMinutes": 65,
+   "cardTags": {
+    "en": [
+     "Budget"
+    ],
+    "km": [
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-caramelized-pork-and-eggs"
+   ],
+   "mediaIds": [
+    "media-caramelized-pork-and-eggs"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-chocolate-mochi",
+   "slug": "chocolate-mochi",
+   "order": 66,
+   "name": {
+    "km": "នំម៉ូជីសូកូឡា",
+    "en": "Chocolate mochi"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "នំម៉ូជីសំបកទន់យឺត ប្រឡាក់ម្សៅកាកាវ ជាមួយស្នូលសូកូឡារលាយនៅខាងក្នុង ខ្នាតសម្រាប់មនុស្សម្នាក់ (៣ ទៅ ៤ គ្រាប់តូច)។",
+    "en": "Soft, chewy mochi dusted with cocoa, with a melting chocolate filling inside. Makes 3 to 4 small pieces for one person."
+   },
+   "categoryIds": [
+    "cat-desserts"
+   ],
+   "meals": [
+    "snack",
+    "dessert"
+   ],
+   "level": "hard",
+   "timeMinutes": 30,
+   "cardTags": {
+    "en": [],
+    "km": []
+   },
+   "recipeIds": [
+    "rec-chocolate-mochi"
+   ],
+   "mediaIds": [
+    "media-chocolate-mochi"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-fish-amok",
+   "slug": "fish-amok",
+   "order": 67,
+   "name": {
+    "km": "អាម៉ុកត្រី",
+    "en": "Fish amok"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "រសជាតិដើមនៃម្ហូបខ្មែរ! សាច់ត្រីស្រស់ៗចំហុយជាមួយគ្រឿងក្រអូប និងខ្ទិះដូង ឆ្ងាញ់ពិសា។",
+    "en": "A true taste of Khmer cooking! Fish steamed with fragrant kroeung and coconut milk until soft and creamy."
+   },
+   "categoryIds": [
+    "cat-main-dishes"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "hard",
+   "timeMinutes": 40,
+   "cardTags": {
+    "en": [],
+    "km": []
+   },
+   "recipeIds": [
+    "rec-fish-amok"
+   ],
+   "mediaIds": [
+    "media-fish-amok"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-num-banhchok",
+   "slug": "num-banhchok",
+   "order": 68,
+   "name": {
+    "km": "នំបញ្ចុកសម្លខ្មែរ",
+    "en": "Num banhchok with green curry"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "អាហារពេលព្រឹកដ៏ពេញនិយម! នំបញ្ចុកស្រស់ៗស្រូបសម្លត្រីគ្រឿងក្រអូប ផ្ទាប់បន្លែស្រួយៗ ឈ្ងុយឆ្ងាញ់ជាប់ចិត្ត។",
+    "en": "Cambodia's favorite morning noodles! Fresh rice noodles in a fragrant green fish curry, with lots of crunchy vegetables."
+   },
+   "categoryIds": [
+    "cat-rice-noodles"
+   ],
+   "meals": [
+    "breakfast"
+   ],
+   "level": "hard",
+   "timeMinutes": 45,
+   "cardTags": {
+    "en": [],
+    "km": []
+   },
+   "recipeIds": [
+    "rec-num-banhchok"
+   ],
+   "mediaIds": [
+    "media-num-banhchok"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  },
+  {
+   "id": "dish-samlor-korko",
+   "slug": "samlor-korko",
+   "order": 69,
+   "name": {
+    "km": "សម្លកកូរ",
+    "en": "Samlor korko"
+   },
+   "aliases": [],
+   "transliterations": [],
+   "description": {
+    "km": "ម្ហូបប្រពៃណីខ្មែរដ៏សម្បូរបែប! សម្លគ្រឿងបន្លែចម្រុះ ខាប់ឈ្ងុយដោយអង្ករលីង រសជាតិដើមពិតៗ។",
+    "en": "A hearty Cambodian classic! A thick soup full of market vegetables, fragrant kroeung, and toasted rice."
+   },
+   "categoryIds": [
+    "cat-soups-stews"
+   ],
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "level": "hard",
+   "timeMinutes": 45,
+   "cardTags": {
+    "en": [
+     "Budget"
+    ],
+    "km": [
+     "សន្សំ"
+    ]
+   },
+   "recipeIds": [
+    "rec-samlor-korko"
+   ],
+   "mediaIds": [
+    "media-samlor-korko"
+   ],
+   "sourceIds": [],
+   "cultureArticleIds": [],
+   "publicationState": "published",
+   "isCatalogOnly": false
+  }
+ ]
+}
